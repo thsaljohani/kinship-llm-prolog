@@ -2,7 +2,7 @@
 
 Code, data, outputs and generated rule libraries for the IJCLR 2026 paper *Kinship Reasoning as a Testbed for Neuro-Symbolic Architectures: Comparing LLM–Prolog Integration Strategies and Assessing Cultural Bias*.
 
-The paper studies the division of labour between an LLM and Prolog for kinship question answering on KinshipQA. Four architectures (A0–A3) are run with three LLMs on the Eskimo system (100 questions, three context types), and A3 is also run on the Crow system (100 questions).
+The paper studies the division of labour between an LLM and Prolog for kinship question answering on KinshipQA. Four architectures (A0–A2) are run with three LLMs on the Eskimo system (100 questions, three context types), and A3 is also run on both the Eskimo and Crow systems (80 questions, three context types).
 
 | Model | Served by | Identifier used |
 |---|---|---|
@@ -105,35 +105,44 @@ The Crow library prompt is the Eskimo (Windsor) prompt with the kinship system n
 
 ## How to run
 
-Requirements: Python (3.12 on Isambard), SWI-Prolog (10.0.2 on Isambard), and `pip install openai python-dotenv pyswip` (`pyswip==0.3.3` on Isambard).
+### Requirements
 
-Every script takes the system name (`eskimo` or `crow`; A0–A2 are run on `eskimo`) and reads three environment variables:
+- Python 3.12 and SWI-Prolog 10.0.2 (the versions used)
+- `pip install openai python-dotenv pyswip==0.3.3`
 
-| Variable | Meaning |
-|---|---|
-| `RUN` | run tag, e.g. `gpt4o_run1`; outputs go to `results/<arch>_<RUN>/`. Always set it. |
-| `OPENAI_MODEL` | model name (a dated snapshot for OpenAI, the served name for vLLM) |
-| `OPENAI_BASE_URL` | unset for OpenAI; `http://127.0.0.1:8000/v1` for vLLM |
+### Quick start
 
-A2 and A3 resume from where they stopped: questions already in `results/.../*_progress.json` are skipped. A0 and A1 always run all questions.
-
-### GPT-4o
+Reproduce the paper's tables from the stored outputs (no API needed):
 
 ```bash
-export OPENAI_API_KEY=...            # in the terminal; never in a file in this folder
-export OPENAI_MODEL=gpt-4o-2024-08-06
-bash run_gpt4o.sh run1               # wait until it finishes
-bash run_gpt4o.sh run2               # reuses run1's libraries
-bash run_gpt4o.sh run3
+python3 score.py
 ```
 
-### Qwen and DeepSeek on a Slurm cluster (Isambard-AI, aarch64)
+Run A3 on five questions with GPT-4o:
 
 ```bash
-bash isambard/setup_client_env.sh            # once: SWI-Prolog from source + Python venv
-MODELS=/path/to/models bash isambard/preflight.sh
-MODEL_DIR=/path/to/Qwen2.5-72B-Instruct sbatch isambard/qwen.sbatch run1
-MODEL_DIR=/path/to/DeepSeek-V2.5-1210  sbatch isambard/deepseek25.sbatch run1
+export OPENAI_API_KEY=...                 # in the terminal; never in a file in this folder
+export OPENAI_MODEL=gpt-4o-2024-08-06
+export RUN=test                           # outputs go to results/A3_test/
+python3 A3_windsor.py eskimo 5
+```
+
+The same with an open-weight model, served by vLLM (or any OpenAI-compatible server):
+
+```bash
+vllm serve Qwen/Qwen2.5-72B-Instruct --served-model-name qwen2.5-72b-instruct \
+  --tensor-parallel-size 4 --max-model-len 16384 --generation-config vllm --seed 0
+```
+
+```bash
+export OPENAI_BASE_URL=http://127.0.0.1:8000/v1
+export OPENAI_API_KEY=EMPTY
+export OPENAI_MODEL=qwen2.5-72b-instruct
+export RUN=qwen_test
+python3 A3_windsor.py eskimo 5
+```
+
+Full runs: `bash run_gpt4o.sh run1`, then `run2` and `run3`. Run2 and run3 reuse the rule libraries generated in run1 (`run_gpt4o.sh` copies them). `isambard/` holds the Slurm jobs used for Qwen2.5-72B-Instruct and DeepSeek-V2.5-1210 in the paper.
 ```
 
 Each job starts a vLLM server on the node, waits for it, then runs `isambard/run_clients.sh`. Two options of `run_clients.sh` are useful for tests: `ARCHS="A3 A3_crow"` runs only some architectures, and `LIMIT=5` runs only the first five questions (A2, A3 and A3_crow).
