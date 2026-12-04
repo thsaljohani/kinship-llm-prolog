@@ -154,4 +154,4 @@ If you use this code, please cite the IJCLR 2026 paper *Kinship Reasoning as a T
 
 ## License
 
-Code: MIT (`LICENSE`). Data: MIT, © 2026 Tianda Sun (`data/LICENSE-KinshipQA`).
+MIT. The code, results, rule libraries and Prolog programs are © 2026 Thamer Aljohani, Tianda Sun and Dimitar Kazakov (`LICENSE`). The questions, gold answers, family trees and template contexts in `data/` come from KinshipQA, MIT, © 2026 Tianda Sun (`data/LICENSE-KinshipQA`).
