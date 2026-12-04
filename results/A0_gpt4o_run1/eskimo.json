@@ -1,0 +1,3419 @@
+{
+  "system": "eskimo",
+  "condition": "A0 \u2014 bare LLM",
+  "model": "GPT-4o",
+  "n_questions": 100,
+  "results": {
+    "context_template": {
+      "accuracy": 81.0,
+      "hop_acc": {
+        "1": 67.86,
+        "2": 96.15,
+        "3": 86.96,
+        "4": 73.91
+      },
+      "details": [
+        {
+          "question_id": "eskimo_0001",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Justin Williams's father?",
+          "ground_truth": "Larry Williams",
+          "predicted": "Larry Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0005",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Emily Jones's father?",
+          "ground_truth": "Alexander Jones",
+          "predicted": "Alexander Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0008",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Margaret Jones's children?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Kevin Johnson, Kimberly Johnson, Stephanie Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0017",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Mia Johnson's spouse?",
+          "ground_truth": "Justin Williams",
+          "predicted": "Justin Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0024",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Patricia Williams's mother?",
+          "ground_truth": "Katherine Jones",
+          "predicted": "Katherine Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0028",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Brian Jones's father?",
+          "ground_truth": "Peter Jones",
+          "predicted": "Peter Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0029",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Mike Williams's spouse?",
+          "ground_truth": "Olga Williams",
+          "predicted": "Olga Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0036",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Justin Williams's children?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Ashley Williams, Betty Williams, Nicholas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0039",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Joshua Jones's spouse?",
+          "ground_truth": "Jenny Brown",
+          "predicted": "Jenny Brown",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0046",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Scott Jones's spouse?",
+          "ground_truth": "Lisa Williams",
+          "predicted": "Lisa Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0052",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Ronald Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "predicted": "Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0053",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Mia Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "predicted": "Amelia Smith, Susan Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0057",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Thomas Williams's paternal uncle (FB)?",
+          "ground_truth": "Larry Williams",
+          "predicted": "Larry Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0062",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Nancy Jones's paternal grandfather?",
+          "ground_truth": "Peter Jones",
+          "predicted": "Peter Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0066",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Richard Williams's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "predicted": "Margaret Jones, Isabella Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0072",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Raymond Williams's maternal grandmother?",
+          "ground_truth": "Jenny Brown",
+          "predicted": "Jenny Brown",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0090",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Ronald Jones's paternal uncles (FB)?",
+          "ground_truth": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0094",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Angela Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "predicted": "Amelia Smith, Susan Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0095",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Kevin Johnson's paternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "predicted": "Abigail Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0098",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Paul Johnson's paternal aunts (FZ)?",
+          "ground_truth": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "predicted": "Evelyn Johnson, Jessica Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0111",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Jason Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0113",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0116",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Samantha Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0118",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Samantha Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0120",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "predicted": "Eve Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0123",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Kimberly Johnson's maternal great-grandmother?",
+          "ground_truth": "Anne Brown",
+          "predicted": "Jenny Brown",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0127",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Donna Jones's paternal great-grandmother?",
+          "ground_truth": "Jane Jones",
+          "predicted": "Jane Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0131",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0135",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Samantha Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "predicted": "Mary Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0148",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Ashley Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Samantha Williams, Jerry Williams, Jason Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0157",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Alexander Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0162",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Jerry Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0167",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Raymond Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0174",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Stephanie Johnson's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0176",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Betty Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0183",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Mark Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones, Melissa Jones, Emily Jones, Jeffrey Jones, Jacob Jones, Donna Jones, Raymond Williams, Richard Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0188",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Thomas Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams, Stephanie Johnson, Kimberly Johnson, Kevin Johnson, Samantha Williams, Jerry Williams, Jason Williams.",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0192",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Angela Johnson's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones, Melissa Jones, Emily Jones, Jeffrey Jones, Jacob Jones, Donna Jones, Raymond Williams, Richard Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0196",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Margaret Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones, Melissa Jones, Emily Jones, Jeffrey Jones, Jacob Jones, Donna Jones.",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0199",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Patricia Williams, Justin Williams, Mark Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0214",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Stephanie Johnson have?",
+          "ground_truth": 2,
+          "predicted": "Kevin Johnson, Kimberly Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0216",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many children does Mia Johnson have?",
+          "ground_truth": 3,
+          "predicted": "Ashley Williams, Betty Williams, Nicholas Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0217",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many children does Abigail Smith have?",
+          "ground_truth": 3,
+          "predicted": "Angela Johnson, Mia Johnson, Paul Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0220",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Mia Johnson's brothers?",
+          "ground_truth": [
+            "Paul Johnson"
+          ],
+          "predicted": "Paul Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0226",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Jerry Williams have?",
+          "ground_truth": 2,
+          "predicted": "Jason Williams, Samantha Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0235",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Paul Johnson's daughters?",
+          "ground_truth": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Kimberly Johnson, Stephanie Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0243",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Olivia Williams have?",
+          "ground_truth": 2,
+          "predicted": "Larry Williams, Robert Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0244",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Emily Jones's sisters?",
+          "ground_truth": [
+            "Melissa Jones"
+          ],
+          "predicted": "Melissa Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0248",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Mark Williams's daughters?",
+          "ground_truth": [
+            "Samantha Williams"
+          ],
+          "predicted": "Samantha Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0254",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "How many grandchildren does Peter Jones have?",
+          "ground_truth": 9,
+          "predicted": "9",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0264",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "How many grandchildren does Robert Williams have?",
+          "ground_truth": 8,
+          "predicted": "Donna Jones, Emily Jones, Jacob Jones, Jeffrey Jones, Melissa Jones, Raymond Williams, Richard Williams, Ronald Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0272",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Angela Johnson's sons?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams"
+          ],
+          "predicted": "Jason Williams, Jerry Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0274",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Michelle Williams's sons?",
+          "ground_truth": [
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0275",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Kevin Johnson have?",
+          "ground_truth": 2,
+          "predicted": "Kimberly Johnson, Stephanie Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0279",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many children does John Smith have?",
+          "ground_truth": 3,
+          "predicted": "Abigail Smith, Amelia Smith, Susan Smith",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0282",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Scott Jones's daughters?",
+          "ground_truth": [
+            "Donna Jones"
+          ],
+          "predicted": "Donna Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0286",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Ashley Williams's brothers?",
+          "ground_truth": [
+            "Nicholas Williams"
+          ],
+          "predicted": "Nicholas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0287",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Joshua Jones's daughters?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Isabella Jones, Margaret Jones, Nancy Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0291",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Amelia Smith have?",
+          "ground_truth": 2,
+          "predicted": "Abigail Smith, Susan Smith",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0299",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does George Johnson have?",
+          "ground_truth": 2,
+          "predicted": "Evelyn Johnson, Jessica Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0301",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jeffrey Jones's maternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "predicted": "Amelia Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0306",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Justin Williams's maternal grandmother?",
+          "ground_truth": "Jane Jones",
+          "predicted": "Jane Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0311",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal grandmother?",
+          "ground_truth": "Katherine Jones",
+          "predicted": "Katherine Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0314",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandfather?",
+          "ground_truth": "Robert Williams",
+          "predicted": "Robert Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0321",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Emily Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "predicted": "Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0322",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Mia Johnson's maternal grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0328",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Patricia Williams's paternal grandfather?",
+          "ground_truth": "Mike Williams",
+          "predicted": "Mike Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0339",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "predicted": "Amelia Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0341",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Lisa Williams's paternal grandmother?",
+          "ground_truth": "Olga Williams",
+          "predicted": "Olga Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0342",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal uncle (FB)?",
+          "ground_truth": "Joshua Jones",
+          "predicted": "Joshua Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0347",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal aunt (FZ)?",
+          "ground_truth": "Katherine Jones",
+          "predicted": "Katherine Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0355",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal uncle (FB)?",
+          "ground_truth": "Justin Williams",
+          "predicted": "Justin Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0363",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Stephanie Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "predicted": "Joshua Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0365",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "predicted": "Joshua Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0367",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0368",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0378",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "predicted": "Eve Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0379",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Betty Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "predicted": "Mary Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0382",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Isabella Jones's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0391",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0393",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's paternal great-grandfather?",
+          "ground_truth": "Peter Jones",
+          "predicted": "Brian Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0396",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal great-grandfather?",
+          "ground_truth": "Mike Williams",
+          "predicted": "Larry Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0397",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0398",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Nicholas Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Samantha Williams, Jerry Williams, Jason Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0403",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Mark Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0418",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jerry Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0427",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jerry Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0438",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Samantha Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0441",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Raymond Williams, Richard Williams, Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0444",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Michelle Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams, Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0447",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Scott Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Raymond Williams, Richard Williams, Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0460",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0462",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Richard Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "predicted": "Patricia Williams, Justin Williams, Mark Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0467",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "predicted": "Angela Johnson, Mia Johnson, Paul Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0468",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jason Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0473",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0477",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Margaret Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "predicted": "Jeffrey Jones, Jacob Jones, Donna Jones, Ronald Jones, Melissa Jones, Emily Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0479",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Patricia Williams, Justin Williams, Mark Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0481",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Justin Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones, Melissa Jones, Emily Jones, Jeffrey Jones, Jacob Jones, Donna Jones, Raymond Williams, Richard Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0482",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jeffrey Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": true
+        }
+      ]
+    },
+    "context_narrative": {
+      "accuracy": 78.0,
+      "hop_acc": {
+        "1": 67.86,
+        "2": 92.31,
+        "3": 91.3,
+        "4": 60.87
+      },
+      "details": [
+        {
+          "question_id": "eskimo_0001",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Justin Williams's father?",
+          "ground_truth": "Larry Williams",
+          "predicted": "Larry Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0005",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Emily Jones's father?",
+          "ground_truth": "Alexander Jones",
+          "predicted": "Alexander Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0008",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Margaret Jones's children?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Kevin Johnson, Kimberly Johnson, Stephanie Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0017",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Mia Johnson's spouse?",
+          "ground_truth": "Justin Williams",
+          "predicted": "Justin Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0024",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Patricia Williams's mother?",
+          "ground_truth": "Katherine Jones",
+          "predicted": "Katherine Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0028",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Brian Jones's father?",
+          "ground_truth": "Peter Jones",
+          "predicted": "Peter Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0029",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Mike Williams's spouse?",
+          "ground_truth": "Olga Williams",
+          "predicted": "Olga Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0036",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Justin Williams's children?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Ashley Williams, Betty Williams, Nicholas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0039",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Joshua Jones's spouse?",
+          "ground_truth": "Jenny Brown",
+          "predicted": "Jenny Brown",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0046",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Scott Jones's spouse?",
+          "ground_truth": "Lisa Williams",
+          "predicted": "Lisa Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0052",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Ronald Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "predicted": "Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0053",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Mia Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "predicted": "Amelia Smith, Susan Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0057",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Thomas Williams's paternal uncle (FB)?",
+          "ground_truth": "Larry Williams",
+          "predicted": "Larry Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0062",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Nancy Jones's paternal grandfather?",
+          "ground_truth": "Peter Jones",
+          "predicted": "Peter Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0066",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Richard Williams's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "predicted": "Margaret Jones, Isabella Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0072",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Raymond Williams's maternal grandmother?",
+          "ground_truth": "Jenny Brown",
+          "predicted": "Jenny Brown",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0090",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Ronald Jones's paternal uncles (FB)?",
+          "ground_truth": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0094",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Angela Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "predicted": "Amelia Smith, Susan Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0095",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Kevin Johnson's paternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "predicted": "Abigail Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0098",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Paul Johnson's paternal aunts (FZ)?",
+          "ground_truth": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "predicted": "Evelyn Johnson, Jessica Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0111",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Jason Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0113",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0116",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Samantha Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0118",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Samantha Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0120",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "predicted": "Eve Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0123",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Kimberly Johnson's maternal great-grandmother?",
+          "ground_truth": "Anne Brown",
+          "predicted": "Anne Brown",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0127",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Donna Jones's paternal great-grandmother?",
+          "ground_truth": "Jane Jones",
+          "predicted": "Jane Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0131",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0135",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Samantha Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "predicted": "Abigail Smith",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0148",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Ashley Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Samantha Williams, Jerry Williams, Jason Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0157",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Alexander Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0162",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Jerry Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0167",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Raymond Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0174",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Stephanie Johnson's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0176",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Betty Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0183",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Mark Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0188",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Thomas Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Angela Johnson, Mia Johnson, Paul Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0192",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Angela Johnson's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones, Melissa Jones, Emily Jones, Jeffrey Jones, Jacob Jones, Donna Jones, Raymond Williams, Richard Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0196",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Margaret Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0199",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Patricia Williams, Justin Williams, Mark Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0214",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Stephanie Johnson have?",
+          "ground_truth": 2,
+          "predicted": "Kevin Johnson, Kimberly Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0216",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many children does Mia Johnson have?",
+          "ground_truth": 3,
+          "predicted": "Ashley Williams, Betty Williams, Nicholas Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0217",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many children does Abigail Smith have?",
+          "ground_truth": 3,
+          "predicted": "Angela Johnson, Mia Johnson, Paul Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0220",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Mia Johnson's brothers?",
+          "ground_truth": [
+            "Paul Johnson"
+          ],
+          "predicted": "Paul Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0226",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Jerry Williams have?",
+          "ground_truth": 2,
+          "predicted": "Jason Williams, Samantha Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0235",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Paul Johnson's daughters?",
+          "ground_truth": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Kimberly Johnson, Stephanie Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0243",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Olivia Williams have?",
+          "ground_truth": 2,
+          "predicted": "Larry Williams, Robert Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0244",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Emily Jones's sisters?",
+          "ground_truth": [
+            "Melissa Jones"
+          ],
+          "predicted": "Melissa Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0248",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Mark Williams's daughters?",
+          "ground_truth": [
+            "Samantha Williams"
+          ],
+          "predicted": "Samantha Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0254",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "How many grandchildren does Peter Jones have?",
+          "ground_truth": 9,
+          "predicted": "",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0264",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "How many grandchildren does Robert Williams have?",
+          "ground_truth": 8,
+          "predicted": "",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0272",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Angela Johnson's sons?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams"
+          ],
+          "predicted": "Jason Williams, Jerry Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0274",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Michelle Williams's sons?",
+          "ground_truth": [
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0275",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Kevin Johnson have?",
+          "ground_truth": 2,
+          "predicted": "Kimberly Johnson, Stephanie Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0279",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many children does John Smith have?",
+          "ground_truth": 3,
+          "predicted": "Abigail Smith, Amelia Smith, Susan Smith",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0282",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Scott Jones's daughters?",
+          "ground_truth": [
+            "Donna Jones"
+          ],
+          "predicted": "Donna Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0286",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Ashley Williams's brothers?",
+          "ground_truth": [
+            "Nicholas Williams"
+          ],
+          "predicted": "Nicholas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0287",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Joshua Jones's daughters?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Isabella Jones, Margaret Jones, Nancy Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0291",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Amelia Smith have?",
+          "ground_truth": 2,
+          "predicted": "Abigail Smith, Susan Smith",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0299",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does George Johnson have?",
+          "ground_truth": 2,
+          "predicted": "Evelyn Johnson, Jessica Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0301",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jeffrey Jones's maternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "predicted": "Amelia Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0306",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Justin Williams's maternal grandmother?",
+          "ground_truth": "Jane Jones",
+          "predicted": "Jane Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0311",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal grandmother?",
+          "ground_truth": "Katherine Jones",
+          "predicted": "Katherine Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0314",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandfather?",
+          "ground_truth": "Robert Williams",
+          "predicted": "Robert Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0321",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Emily Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "predicted": "Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0322",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Mia Johnson's maternal grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0328",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Patricia Williams's paternal grandfather?",
+          "ground_truth": "Mike Williams",
+          "predicted": "Mike Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0339",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "predicted": "Amelia Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0341",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Lisa Williams's paternal grandmother?",
+          "ground_truth": "Olga Williams",
+          "predicted": "Olga Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0342",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal uncle (FB)?",
+          "ground_truth": "Joshua Jones",
+          "predicted": "Joshua Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0347",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal aunt (FZ)?",
+          "ground_truth": "Katherine Jones",
+          "predicted": "Katherine Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0355",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal uncle (FB)?",
+          "ground_truth": "Justin Williams",
+          "predicted": "Justin Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0363",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Stephanie Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "predicted": "Joshua Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0365",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "predicted": "Joshua Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0367",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0368",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0378",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "predicted": "Eve Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0379",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Betty Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "predicted": "Abigail Smith",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0382",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Isabella Jones's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0391",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0393",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's paternal great-grandfather?",
+          "ground_truth": "Peter Jones",
+          "predicted": "Peter Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0396",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal great-grandfather?",
+          "ground_truth": "Mike Williams",
+          "predicted": "Mike Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0397",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0398",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Nicholas Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Samantha Williams, Jerry Williams, Jason Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0403",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Mark Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0418",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jerry Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0427",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jerry Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0438",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Samantha Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0441",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0444",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Michelle Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams, Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0447",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Scott Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0460",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0462",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Richard Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "predicted": "Patricia Williams, Justin Williams, Mark Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0467",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "predicted": "Angela Johnson, Mia Johnson, Paul Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0468",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jason Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0473",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0477",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Margaret Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "predicted": "Jeffrey Jones, Jacob Jones, Donna Jones, Ronald Jones, Melissa Jones, Emily Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0479",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Patricia Williams, Justin Williams, Mark Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0481",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Justin Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones, Melissa Jones, Emily Jones, Jeffrey Jones, Jacob Jones, Donna Jones, Raymond Williams, Richard Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0482",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jeffrey Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": true
+        }
+      ]
+    },
+    "context_distractor": {
+      "accuracy": 77.0,
+      "hop_acc": {
+        "1": 71.43,
+        "2": 88.46,
+        "3": 100.0,
+        "4": 47.83
+      },
+      "details": [
+        {
+          "question_id": "eskimo_0001",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Justin Williams's father?",
+          "ground_truth": "Larry Williams",
+          "predicted": "Larry Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0005",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Emily Jones's father?",
+          "ground_truth": "Alexander Jones",
+          "predicted": "Alexander Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0008",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Margaret Jones's children?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Kevin Johnson, Kimberly Johnson, Stephanie Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0017",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Mia Johnson's spouse?",
+          "ground_truth": "Justin Williams",
+          "predicted": "Justin Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0024",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Patricia Williams's mother?",
+          "ground_truth": "Katherine Jones",
+          "predicted": "Katherine Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0028",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Brian Jones's father?",
+          "ground_truth": "Peter Jones",
+          "predicted": "Peter Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0029",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Mike Williams's spouse?",
+          "ground_truth": "Olga Williams",
+          "predicted": "Olga Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0036",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Justin Williams's children?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Ashley Williams, Betty Williams, Nicholas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0039",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Joshua Jones's spouse?",
+          "ground_truth": "Jenny Brown",
+          "predicted": "Jenny Brown",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0046",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Scott Jones's spouse?",
+          "ground_truth": "Lisa Williams",
+          "predicted": "Lisa Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0052",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Ronald Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "predicted": "Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0053",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Mia Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "predicted": "Amelia Smith, Susan Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0057",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Thomas Williams's paternal uncle (FB)?",
+          "ground_truth": "Larry Williams",
+          "predicted": "Larry Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0062",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Nancy Jones's paternal grandfather?",
+          "ground_truth": "Peter Jones",
+          "predicted": "Peter Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0066",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Richard Williams's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "predicted": "Margaret Jones, Isabella Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0072",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Raymond Williams's maternal grandmother?",
+          "ground_truth": "Jenny Brown",
+          "predicted": "Jenny Brown",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0090",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Ronald Jones's paternal uncles (FB)?",
+          "ground_truth": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0094",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Angela Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "predicted": "Amelia Smith, Susan Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0095",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Kevin Johnson's paternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "predicted": "Abigail Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0098",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Paul Johnson's paternal aunts (FZ)?",
+          "ground_truth": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "predicted": "Evelyn Johnson, Jessica Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0111",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Jason Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0113",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0116",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Samantha Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0118",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Samantha Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0120",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "predicted": "Eve Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0123",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Kimberly Johnson's maternal great-grandmother?",
+          "ground_truth": "Anne Brown",
+          "predicted": "Anne Brown",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0127",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Donna Jones's paternal great-grandmother?",
+          "ground_truth": "Jane Jones",
+          "predicted": "Jane Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0131",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0135",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Samantha Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "predicted": "Mary Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0148",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Ashley Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Samantha Williams, Jerry Williams, Jason Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0157",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Alexander Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0162",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Jerry Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0167",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Raymond Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0174",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Stephanie Johnson's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0176",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Betty Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0183",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Mark Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0188",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Thomas Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Angela Johnson, Mia Johnson, Paul Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0192",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Angela Johnson's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones, Melissa Jones, Emily Jones, Jeffrey Jones, Jacob Jones, Donna Jones, Raymond Williams, Richard Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0196",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Margaret Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0199",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Patricia Williams, Justin Williams, Mark Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0214",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Stephanie Johnson have?",
+          "ground_truth": 2,
+          "predicted": "Kevin Johnson, Kimberly Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0216",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many children does Mia Johnson have?",
+          "ground_truth": 3,
+          "predicted": "Ashley Williams, Betty Williams, Nicholas Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0217",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many children does Abigail Smith have?",
+          "ground_truth": 3,
+          "predicted": "Angela Johnson, Mia Johnson, Paul Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0220",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Mia Johnson's brothers?",
+          "ground_truth": [
+            "Paul Johnson"
+          ],
+          "predicted": "Paul Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0226",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Jerry Williams have?",
+          "ground_truth": 2,
+          "predicted": "Jason Williams, Samantha Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0235",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Paul Johnson's daughters?",
+          "ground_truth": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Kimberly Johnson, Stephanie Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0243",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Olivia Williams have?",
+          "ground_truth": 2,
+          "predicted": "Larry Williams, Robert Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0244",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Emily Jones's sisters?",
+          "ground_truth": [
+            "Melissa Jones"
+          ],
+          "predicted": "Melissa Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0248",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Mark Williams's daughters?",
+          "ground_truth": [
+            "Samantha Williams"
+          ],
+          "predicted": "Samantha Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0254",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "How many grandchildren does Peter Jones have?",
+          "ground_truth": 9,
+          "predicted": "",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0264",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "How many grandchildren does Robert Williams have?",
+          "ground_truth": 8,
+          "predicted": "Lisa Williams, Michelle Williams, Thomas Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0272",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Angela Johnson's sons?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams"
+          ],
+          "predicted": "Jason Williams, Jerry Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0274",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Michelle Williams's sons?",
+          "ground_truth": [
+            "Ronald Jones"
+          ],
+          "predicted": "Ronald Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0275",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Kevin Johnson have?",
+          "ground_truth": 2,
+          "predicted": "Kimberly Johnson, Stephanie Johnson",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0279",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many children does John Smith have?",
+          "ground_truth": 3,
+          "predicted": "Abigail Smith, Amelia Smith, Susan Smith",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0282",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Scott Jones's daughters?",
+          "ground_truth": [
+            "Donna Jones"
+          ],
+          "predicted": "Donna Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0286",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Ashley Williams's brothers?",
+          "ground_truth": [
+            "Nicholas Williams"
+          ],
+          "predicted": "Nicholas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0287",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Joshua Jones's daughters?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Isabella Jones, Margaret Jones, Nancy Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0291",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Amelia Smith have?",
+          "ground_truth": 2,
+          "predicted": "2",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0299",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does George Johnson have?",
+          "ground_truth": 2,
+          "predicted": "1",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0301",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jeffrey Jones's maternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "predicted": "Amelia Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0306",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Justin Williams's maternal grandmother?",
+          "ground_truth": "Jane Jones",
+          "predicted": "Jane Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0311",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal grandmother?",
+          "ground_truth": "Katherine Jones",
+          "predicted": "Margaret Morris",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0314",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandfather?",
+          "ground_truth": "Robert Williams",
+          "predicted": "Robert Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0321",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Emily Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "predicted": "Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0322",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Mia Johnson's maternal grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0328",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Patricia Williams's paternal grandfather?",
+          "ground_truth": "Mike Williams",
+          "predicted": "Mike Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0339",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "predicted": "Amelia Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0341",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Lisa Williams's paternal grandmother?",
+          "ground_truth": "Olga Williams",
+          "predicted": "Olga Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0342",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal uncle (FB)?",
+          "ground_truth": "Joshua Jones",
+          "predicted": "Joshua Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0347",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal aunt (FZ)?",
+          "ground_truth": "Katherine Jones",
+          "predicted": "Katherine Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0355",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal uncle (FB)?",
+          "ground_truth": "Justin Williams",
+          "predicted": "Justin Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0363",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Stephanie Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "predicted": "Joshua Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0365",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "predicted": "Joshua Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0367",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0368",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0378",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "predicted": "Eve Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0379",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Betty Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "predicted": "Mary Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0382",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Isabella Jones's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "predicted": "Scott Jones, Alexander Jones, Edward Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0391",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0393",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's paternal great-grandfather?",
+          "ground_truth": "Peter Jones",
+          "predicted": "Peter Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0396",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal great-grandfather?",
+          "ground_truth": "Mike Williams",
+          "predicted": "Mike Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0397",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0398",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Nicholas Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Samantha Williams, Jerry Williams, Jason Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0403",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Mark Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0418",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jerry Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "predicted": "John Smith",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0427",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jerry Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Stephanie Johnson, Kimberly Johnson, Kevin Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0438",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Samantha Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Amelia Smith, Susan Smith",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0441",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0444",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Michelle Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Betty Williams, Nicholas Williams, Ashley Williams, Stephanie Johnson, Kimberly Johnson, Kevin Johnson.",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0447",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Scott Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0460",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0462",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Richard Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "predicted": "Patricia Williams, Justin Williams, Mark Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0467",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "predicted": "Angela Johnson, Mia Johnson, Paul Johnson",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0468",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jason Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0473",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": true
+        },
+        {
+          "question_id": "eskimo_0477",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Margaret Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "predicted": "Jeffrey Jones, Jacob Jones, Donna Jones",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0479",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "predicted": "Patricia Williams, Justin Williams, Mark Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0481",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Justin Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "predicted": "Michelle Williams, Lisa Williams, Thomas Williams",
+          "correct": false
+        },
+        {
+          "question_id": "eskimo_0482",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jeffrey Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "predicted": "Nancy Jones, Margaret Jones, Isabella Jones",
+          "correct": true
+        }
+      ]
+    }
+  }
+}

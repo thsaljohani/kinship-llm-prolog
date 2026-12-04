@@ -1,0 +1,107 @@
+```
+father(X, Y):
+- X is the father of Y
+- Y's father is X
+- X is the man who is the parent of Y
+- Y is the child of X, who is a man
+
+mother(X, Y):
+- X is the mother of Y
+- Y's mother is X
+- X is the woman who is the parent of Y
+- Y is the child of X, who is a woman
+
+paternal_grandfather(X, Y):
+- X is the paternal grandfather of Y
+- Y's paternal grandfather is X
+- X is the father of Y's father
+- Y is the grandchild of X, who is the father of Y's father
+
+paternal_grandmother(X, Y):
+- X is the paternal grandmother of Y
+- Y's paternal grandmother is X
+- X is the mother of Y's father
+- Y is the grandchild of X, who is the mother of Y's father
+
+maternal_grandmother(X, Y):
+- X is the maternal grandmother of Y
+- Y's maternal grandmother is X
+- X is the mother of Y's mother
+- Y is the grandchild of X, who is the mother of Y's mother
+
+grandfather(X, Y):
+- X is the grandfather of Y
+- Y's grandfather is X
+- X is the man who is the parent of one of Y's parents
+- Y is the grandchild of X, who is a man
+
+grandmother(X, Y):
+- X is the grandmother of Y
+- Y's grandmother is X
+- X is the woman who is the parent of one of Y's parents
+- Y is the grandchild of X, who is a woman
+
+aunt(X, Y):
+- X is the aunt of Y
+- Y's aunt is X
+- X is the sister of one of Y's parents
+- Y is the niece/nephew of X, who is the sister of Y's parent
+
+uncle(X, Y):
+- X is the uncle of Y
+- Y's uncle is X
+- X is the brother of one of Y's parents
+- Y is the niece/nephew of X, who is the brother of Y's parent
+
+brother(X, Y):
+- X is the brother of Y
+- Y's brother is X
+- X is the man who shares both parents with Y
+- Y is the sibling of X, who is a man
+
+sister(X, Y):
+- X is the sister of Y
+- Y's sister is X
+- X is the woman who shares both parents with Y
+- Y is the sibling of X, who is a woman
+
+cousin(X, Y):
+- X is the cousin of Y
+- Y's cousin is X
+- X is the child of a sibling of Y's parent
+- Y is the cousin of X, who is the child of a sibling of Y's parent
+
+spouse(X, Y):
+- X is the spouse of Y
+- Y's spouse is X
+- X is married to Y
+- Y is married to X
+
+parent(X, Y):
+- X is the parent of Y
+- Y's parent is X
+- X is either the father or mother of Y
+- Y is the child of X
+
+sibling(X, Y):
+- X is the sibling of Y
+- Y's sibling is X
+- X shares both parents with Y
+- Y is the sibling of X
+
+COMPOSED CHAINS:
+To read a possessive chain of several relations spanning multiple generations, translate each step into a predicate using shared intermediate variables. Each step must appear as its own literal, with the last step binding the variable Who. Use maternal/paternal predicates when available.
+
+Examples:
+- "X's father's sibling's children" = the children of a sibling of the father of X
+  -> father(F, X), sibling(S, F), parent(S, Who)
+
+- "X's paternal uncle's grandchildren" = the grandchildren of the paternal uncle of X
+  -> paternal_uncle(U, X), parent(C, U), parent(Who, C)
+
+- "X's mother's sister's son" = the son of the sister of the mother of X
+  -> mother(M, X), sister(S, M), parent(S, Who), man(Who)
+
+- "X's cousin's daughter" = the daughter of the cousin of X
+  -> cousin(C, X), parent(C, D), parent(D, Who), woman(Who)
+```

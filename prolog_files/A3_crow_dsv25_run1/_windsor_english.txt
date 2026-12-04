@@ -1,0 +1,144 @@
+### mother(X, Y)
+- X is the mother of Y
+- Y's mother is X
+- The mother of Y is X
+
+### father(X, Y)
+- X is the father of Y
+- Y's father is X
+- The father of Y is X
+
+### son(X, Y)
+- X is the son of Y
+- Y's son is X
+- The son of Y is X
+
+### daughter(X, Y)
+- X is the daughter of Y
+- Y's daughter is X
+- The daughter of Y is X
+
+### child(X, Y)
+- X is the child of Y
+- Y's child is X
+- The child of Y is X
+
+### brother(X, Y)
+- X is the brother of Y
+- Y's brother is X
+- The brother of Y is X
+
+### sister(X, Y)
+- X is the sister of Y
+- Y's sister is X
+- The sister of Y is X
+
+### sibling(X, Y)
+- X is the sibling of Y
+- Y's sibling is X
+- The sibling of Y is X
+
+### grandchild(X, Y)
+- X is the grandchild of Y
+- Y's grandchild is X
+- The grandchild of Y is X
+
+### maternal_uncle(X, Y)
+- X is the maternal uncle of Y
+- Y's maternal uncle is X
+- The maternal uncle of Y is X
+
+### paternal_uncle(X, Y)
+- X is the paternal uncle of Y
+- Y's paternal uncle is X
+- The paternal uncle of Y is X
+
+### uncle(X, Y)
+- X is the uncle of Y
+- Y's uncle is X
+- The uncle of Y is X
+
+### maternal_aunt(X, Y)
+- X is the maternal aunt of Y
+- Y's maternal aunt is X
+- The maternal aunt of Y is X
+
+### paternal_aunt(X, Y)
+- X is the paternal aunt of Y
+- Y's paternal aunt is X
+- The paternal aunt of Y is X
+
+### aunt(X, Y)
+- X is the aunt of Y
+- Y's aunt is X
+- The aunt of Y is X
+
+### maternal_grandfather(X, Y)
+- X is the maternal grandfather of Y
+- Y's maternal grandfather is X
+- The maternal grandfather of Y is X
+
+### paternal_grandfather(X, Y)
+- X is the paternal grandfather of Y
+- Y's paternal grandfather is X
+- The paternal grandfather of Y is X
+
+### grandfather(X, Y)
+- X is the grandfather of Y
+- Y's grandfather is X
+- The grandfather of Y is X
+
+### maternal_grandmother(X, Y)
+- X is the maternal grandmother of Y
+- Y's maternal grandmother is X
+- The maternal grandmother of Y is X
+
+### paternal_grandmother(X, Y)
+- X is the paternal grandmother of Y
+- Y's paternal grandmother is X
+- The paternal grandmother of Y is X
+
+### grandmother(X, Y)
+- X is the grandmother of Y
+- Y's grandmother is X
+- The grandmother of Y is X
+
+### cousin(X, Y)
+- X is the cousin of Y
+- Y's cousin is X
+- The cousin of Y is X
+
+---
+
+### COMPOSED CHAINS
+
+To read a possessive chain of several relations spanning multiple generations and turn it into a sequence of predicates linked by shared intermediate variables, follow these steps:
+
+1. **Identify each step in the chain**: Break down the possessive chain into individual relations.
+2. **Map each step to a predicate**: Use the predicate names defined in the Prolog file for each relation.
+3. **Link the steps with shared variables**: Each intermediate person in the chain is represented by a fresh variable that is shared between consecutive steps.
+4. **Bind the final variable**: The last step in the chain binds the variable `Who`.
+
+#### Examples:
+
+1. **"X's father's sibling's children"**
+   - The children of a sibling of the father of X
+   - `father(F, X), sibling(S, F), parent(S, Who)`
+
+2. **"X's paternal uncle's grandchildren"**
+   - The grandchildren of the paternal uncle of X
+   - `paternal_uncle(U, X), parent(C, U), parent(Who, C)`
+
+3. **"X's maternal grandmother's sibling's child"**
+   - The child of a sibling of the maternal grandmother of X
+   - `maternal_grandmother(GM, X), sibling(S, GM), parent(S, Who)`
+
+4. **"X's grandfather's sister's grandchildren"**
+   - The grandchildren of the sister of the grandfather of X
+   - `grandfather(G, X), sister(S, G), parent(C, S), parent(Who, C)`
+
+5. **"X's child's cousin's parent"**
+   - The parent of the cousin of the child of X
+   - `parent(C, X), cousin(Co, C), parent(Who, Co)`
+
+In each example, every step of the chain is represented by its own predicate, and intermediate variables are shared between consecutive steps. The last step binds `Who`, which represents the final person in the chain.

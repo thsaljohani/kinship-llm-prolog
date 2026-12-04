@@ -1,0 +1,25 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# OS / Python
+.DS_Store
+__MACOSX/
+__pycache__/
+*.pyc
+
+# run state and local artefacts (not part of the release)
+*_progress.json
+logs/
+*.zip
+preflight.txt
+qwen_libs/
+archive/
+
+# generated Prolog: keep only the rule libraries each model generated (run1, reused by run2/run3);
+# the per-question programs are published as a release asset (prolog_files.zip)
+/prolog_files/*/*
+!/prolog_files/*/_rule_library.pl
+!/prolog_files/*/_windsor_library.pl
+!/prolog_files/*/_windsor_english.txt

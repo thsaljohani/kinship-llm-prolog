@@ -1,0 +1,131 @@
+```
+mother(M, C)
+- M is the mother of C
+- M is C's mother
+- C's mother is M
+- the mother of C is M
+
+father(F, C)
+- F is the father of C
+- F is C's father
+- C's father is F
+- the father of C is F
+
+child(C, P)
+- C is the child of P
+- C is P's child
+- P's child is C
+- the child of P is C
+
+son(S, P)
+- S is the son of P
+- S is P's son
+- P's son is S
+- the son of P is S
+
+daughter(D, P)
+- D is the daughter of P
+- D is P's daughter
+- P's daughter is D
+- the daughter of P is D
+
+sibling(S1, S2)
+- S1 is a sibling of S2
+- S1 is S2's sibling
+- S2's sibling is S1
+- the sibling of S2 is S1
+
+brother(B, S)
+- B is the brother of S
+- B is S's brother
+- S's brother is B
+- the brother of S is B
+
+sister(Sis, S)
+- Sis is the sister of S
+- Sis is S's sister
+- S's sister is Sis
+- the sister of S is Sis
+
+grandchild(GC, GP)
+- GC is the grandchild of GP
+- GC is GP's grandchild
+- GP's grandchild is GC
+- the grandchild of GP is GC
+
+maternal_uncle(U, N)
+- U is the maternal uncle of N
+- U is N's maternal uncle
+- N's maternal uncle is U
+- the maternal uncle of N is U
+
+paternal_uncle(U, N)
+- U is the paternal uncle of N
+- U is N's paternal uncle
+- N's paternal uncle is U
+- the paternal uncle of N is U
+
+maternal_aunt(A, N)
+- A is the maternal aunt of N
+- A is N's maternal aunt
+- N's maternal aunt is A
+- the maternal aunt of N is A
+
+paternal_aunt(A, N)
+- A is the paternal aunt of N
+- A is N's paternal aunt
+- N's paternal aunt is A
+- the paternal aunt of N is A
+
+maternal_grandfather(GF, C)
+- GF is the maternal grandfather of C
+- GF is C's maternal grandfather
+- C's maternal grandfather is GF
+- the maternal grandfather of C is GF
+
+paternal_grandfather(GF, C)
+- GF is the paternal grandfather of C
+- GF is C's paternal grandfather
+- C's paternal grandfather is GF
+- the paternal grandfather of C is GF
+
+maternal_grandmother(GM, C)
+- GM is the maternal grandmother of C
+- GM is C's maternal grandmother
+- C's maternal grandmother is GM
+- the maternal grandmother of C is GM
+
+paternal_grandmother(GM, C)
+- GM is the paternal grandmother of C
+- GM is C's paternal grandmother
+- C's paternal grandmother is GM
+- the paternal grandmother of C is GM
+
+uncle(U, N)
+- U is the uncle of N
+- U is N's uncle
+- N's uncle is U
+- the uncle of N is U
+
+aunt(A, N)
+- A is the aunt of N
+- A is N's aunt
+- N's aunt is A
+- the aunt of N is A
+
+COMPOSED CHAINS
+- To read a possessive chain of several relations spanning multiple generations, break down each step into its corresponding predicate, ensuring each step is represented by its own literal. Intermediate people are fresh variables shared between consecutive steps, and the last step binds the variable Who. Use the maternal/paternal predicates when applicable.
+
+Examples:
+1. "X's father's sibling's children" = the children of a sibling of the father of X
+   -> father(F, X), sibling(S, F), parent(S, Who)
+
+2. "X's paternal uncle's grandchildren" = the grandchildren of the paternal uncle of X
+   -> paternal_uncle(U, X), parent(C, U), parent(Who, C)
+
+3. "X's mother's brother's daughter" = the daughter of the brother of the mother of X
+   -> mother(M, X), brother(B, M), daughter(Who, B)
+
+4. "X's maternal aunt's son" = the son of the maternal aunt of X
+   -> maternal_aunt(A, X), son(Who, A)
+```

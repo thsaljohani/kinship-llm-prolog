@@ -1,0 +1,124 @@
+```
+father(X, Y) = 
+- X is the father of Y
+- Y's father is X
+- X is Y's father
+- Y is the child of X, and X is a man
+
+mother(X, Y) = 
+- X is the mother of Y
+- Y's mother is X
+- X is Y's mother
+- Y is the child of X, and X is a woman
+
+spouse(X, Y) = 
+- X is the spouse of Y
+- Y is the spouse of X
+- X and Y are married to each other
+- X is married to Y
+- Y is married to X
+
+brother(X, Y) = 
+- X is the brother of Y
+- Y's brother is X
+- X is Y's brother
+- X and Y have the same parents, and X is a man
+
+sister(X, Y) = 
+- X is the sister of Y
+- Y's sister is X
+- X is Y's sister
+- X and Y have the same parents, and X is a woman
+
+uncle(X, Y) = 
+- X is the uncle of Y
+- Y's uncle is X
+- X is Y's uncle
+- X is a brother of one of Y's parents, and X is a man
+
+aunt(X, Y) = 
+- X is the aunt of Y
+- Y's aunt is X
+- X is Y's aunt
+- X is a sister of one of Y's parents, and X is a woman
+
+maternal_uncle(X, Y) = 
+- X is the maternal uncle of Y
+- Y's maternal uncle is X
+- X is Y's maternal uncle
+- X is a brother of Y's mother, and X is a man
+
+maternal_aunt(X, Y) = 
+- X is the maternal aunt of Y
+- Y's maternal aunt is X
+- X is Y's maternal aunt
+- X is a sister of Y's mother, and X is a woman
+
+paternal_uncle(X, Y) = 
+- X is the paternal uncle of Y
+- Y's paternal uncle is X
+- X is Y's paternal uncle
+- X is a brother of Y's father, and X is a man
+
+paternal_aunt(X, Y) = 
+- X is the paternal aunt of Y
+- Y's paternal aunt is X
+- X is Y's paternal aunt
+- X is a sister of Y's father, and X is a woman
+
+cousin(X, Y) = 
+- X is the cousin of Y
+- Y's cousin is X
+- X is Y's cousin
+- X and Y have a common grandparent but different parents
+
+first_cousin(X, Y) = 
+- X is the first cousin of Y
+- Y's first cousin is X
+- X is Y's first cousin
+- X and Y are cousins
+
+second_cousin(X, Y) = 
+- X is the second cousin of Y
+- Y's second cousin is X
+- X is Y's second cousin
+- X and Y have a common great-grandparent but different grandparents
+
+third_cousin(X, Y) = 
+- X is the third cousin of Y
+- Y's third cousin is X
+- X is Y's third cousin
+- X and Y have a common great-great-grandparent but different great-grandparents
+
+common_ancestor(X, Y, A) = 
+- A is a common ancestor of X and Y
+- X and Y have A as a common ancestor
+- A is an ancestor of both X and Y
+
+kin_within_three_generations(X, Y) = 
+- X and Y share a common ancestor at most three generations back
+- X and Y are related within three generations
+- X and Y have a common ancestor who is at most three generations removed from both of them
+
+COMPOSED CHAINS
+"X's father's sibling's children" = the children of a sibling of the father of X
+-> father(F, X), sibling(S, F), parent(S, Who)
+
+"X's paternal uncle's grandchildren" = the grandchildren of the paternal uncle of X
+-> paternal_uncle(U, X), parent(C, U), parent(Who, C)
+
+"X's maternal aunt's niece" = the niece of the maternal aunt of X
+-> maternal_aunt(A, X), sister(S, A), parent(S, Who)
+
+"X's cousin's paternal uncle" = the paternal uncle of the cousin of X
+-> cousin(C, X), paternal_uncle(U, C), parent(U, Who)
+
+"X's maternal uncle's cousin's child" = the child of the cousin of the maternal uncle of X
+-> maternal_uncle(U, X), cousin(C, U), parent(C, Who)
+
+"X's second cousin's maternal aunt" = the maternal aunt of the second cousin of X
+-> second_cousin(C, X), maternal_aunt(A, C), parent(A, Who)
+
+"X's third cousin's paternal uncle's child" = the child of the paternal uncle of the third cousin of X
+-> third_cousin(C, X), paternal_uncle(U, C), parent(U, Who)
+```

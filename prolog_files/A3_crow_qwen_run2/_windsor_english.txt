@@ -1,0 +1,173 @@
+```
+mother(M, C) :-
+  M is the mother of C
+  C is the child of M
+  M is the female parent of C
+  C is the offspring of M
+
+father(F, C) :-
+  F is the father of C
+  C is the child of F
+  F is the male parent of C
+  C is the offspring of F
+
+son(S, P) :-
+  S is the son of P
+  P is the parent of S
+  S is the male child of P
+  P is the parent to the male offspring S
+
+daughter(D, P) :-
+  D is the daughter of P
+  P is the parent of D
+  D is the female child of P
+  P is the parent to the female offspring D
+
+child(C, P) :-
+  C is the child of P
+  P is the parent of C
+  C is the offspring of P
+  P is the parent to the offspring C
+
+brother(B, S) :-
+  B is the brother of S
+  S is the sibling of B
+  B is the male sibling of S
+  S is the sibling to the male B
+
+sister(S, B) :-
+  S is the sister of B
+  B is the sibling of S
+  S is the female sibling of B
+  B is the sibling to the female S
+
+sibling(S, B) :-
+  S is the sibling of B
+  B is the sibling of S
+  S is a brother or sister of B
+  B is a brother or sister of S
+
+grandchild(GC, GP) :-
+  GC is the grandchild of GP
+  GP is the grandparent of GC
+  GC is the offspring of the child of GP
+  GP is the grandparent to the offspring GC
+
+maternal_uncle(MU, N) :-
+  MU is the maternal uncle of N
+  N is the niece or nephew of MU through the mother's side
+  MU is the brother of the mother of N
+  N is the offspring of the sister of MU
+
+maternal_aunt(MA, N) :-
+  MA is the maternal aunt of N
+  N is the niece or nephew of MA through the mother's side
+  MA is the sister of the mother of N
+  N is the offspring of the brother of MA
+
+maternal_grandfather(MGF, N) :-
+  MGF is the maternal grandfather of N
+  N is the grandchild of MGF through the mother's side
+  MGF is the father of the mother of N
+  N is the offspring of the daughter of MGF
+
+maternal_grandmother(MGM, N) :-
+  MGM is the maternal grandmother of N
+  N is the grandchild of MGM through the mother's side
+  MGM is the mother of the mother of N
+  N is the offspring of the daughter of MGM
+
+paternal_uncle(PU, N) :-
+  PU is the paternal uncle of N
+  N is the niece or nephew of PU through the father's side
+  PU is the brother of the father of N
+  N is the offspring of the brother of PU
+
+paternal_aunt(PA, N) :-
+  PA is the paternal aunt of N
+  N is the niece or nephew of PA through the father's side
+  PA is the sister of the father of N
+  N is the offspring of the sister of PA
+
+paternal_grandfather(PGF, N) :-
+  PGF is the paternal grandfather of N
+  N is the grandchild of PGF through the father's side
+  PGF is the father of the father of N
+  N is the offspring of the son of PGF
+
+paternal_grandmother(PGM, N) :-
+  PGM is the paternal grandmother of N
+  N is the grandchild of PGM through the father's side
+  PGM is the mother of the father of N
+  N is the offspring of the son of PGM
+
+uncle(U, N) :-
+  U is the uncle of N
+  N is the niece or nephew of U
+  U is the brother of a parent of N
+  N is the offspring of a sibling of U
+
+aunt(A, N) :-
+  A is the aunt of N
+  N is the niece or nephew of A
+  A is the sister of a parent of N
+  N is the offspring of a sibling of A
+
+cousin(C1, C2) :-
+  C1 is the cousin of C2
+  C2 is the cousin of C1
+  C1 and C2 are children of siblings
+  C1 and C2 are offspring of siblings
+
+mother_in_law(MIL, S) :-
+  MIL is the mother-in-law of S
+  S is the son-in-law or daughter-in-law of MIL
+  MIL is the mother of the spouse of S
+  S is the spouse of the child of MIL
+
+father_in_law(FIL, S) :-
+  FIL is the father-in-law of S
+  S is the son-in-law or daughter-in-law of FIL
+  FIL is the father of the spouse of S
+  S is the spouse of the child of FIL
+
+brother_in_law(BIL, S) :-
+  BIL is the brother-in-law of S
+  S is the brother-in-law or sister-in-law of BIL
+  BIL is the brother of the spouse of S
+  S is the spouse of the sibling of BIL
+
+sister_in_law(SIL, S) :-
+  SIL is the sister-in-law of S
+  S is the brother-in-law or sister-in-law of SIL
+  SIL is the sister of the spouse of S
+  S is the spouse of the sibling of SIL
+
+grandparent(GP, C) :-
+  GP is the grandparent of C
+  C is the grandchild of GP
+  GP is the parent of a parent of C
+  C is the offspring of the offspring of GP
+
+grandchild(GC, GP) :-
+  GC is the grandchild of GP
+  GP is the grandparent of GC
+  GC is the offspring of the child of GP
+  GP is the parent of the parent of GC
+
+COMPOSED CHAINS
+"X's father's sibling's children" = the children of a sibling of the father of X
+  -> father(F, X), sibling(S, F), parent(S, Who)
+
+"X's paternal uncle's grandchildren" = the grandchildren of the paternal uncle of X
+  -> paternal_uncle(U, X), parent(C, U), parent(Who, C)
+
+"X's maternal grandmother's brother's children" = the children of the brother of the maternal grandmother of X
+  -> maternal_grandmother(MGM, X), brother(B, MGM), parent(B, Who)
+
+"X's father's sister's children's children" = the children of the children of the paternal aunt of X
+  -> paternal_aunt(PA, X), parent(PA, C1), parent(C1, Who)
+
+"X's mother's brother's sister's children" = the children of the sister of the maternal uncle of X
+  -> maternal_uncle(MU, X), sister(S, MU), parent(S, Who)
+```

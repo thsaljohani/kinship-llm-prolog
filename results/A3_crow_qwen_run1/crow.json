@@ -1,0 +1,4564 @@
+{
+  "system": "crow",
+  "condition": "A3 \u2014 Windsor (LLM-generated crow library, generated once)",
+  "model": "qwen2.5-72b-instruct",
+  "n_questions": 100,
+  "n_completed": 100,
+  "results": {
+    "context_template": {
+      "accuracy": 45.0,
+      "hop_acc": {
+        "1": 82.14,
+        "2": 35.9,
+        "3": 17.39,
+        "4": 40.0
+      },
+      "details": [
+        {
+          "question_id": "crow_0002",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Kimberly Johnson's mother?",
+          "ground_truth": "Margaret Jones",
+          "prolog_query": "mother(Who, 'Kimberly Johnson')",
+          "predicted": [
+            "Margaret Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0003",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Robert Williams's children?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "child(Who, 'Robert Williams')",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0006",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Jessica Johnson's father?",
+          "ground_truth": "Stephen Johnson",
+          "prolog_query": "father(Who, 'Jessica Johnson')",
+          "predicted": [
+            "Stephen Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0007",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Susan Smith's mother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "mother(Who, 'Susan Smith')",
+          "predicted": [
+            "Mary Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0015",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Lisa Williams's father?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "father(Who, 'Lisa Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0016",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Joshua Jones's siblings?",
+          "ground_truth": [
+            "Brian Jones",
+            "Katherine Jones"
+          ],
+          "prolog_query": "sibling(Who, 'Joshua Jones')",
+          "predicted": [
+            "Brian Jones",
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0028",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Jerry Williams's mother?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "mother(Who, 'Jerry Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0033",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Lisa Williams's spouse?",
+          "ground_truth": "Mark Williams",
+          "prolog_query": "spouse(Who, 'Lisa Williams')",
+          "predicted": [
+            "Mark Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0045",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Emily Jones's siblings?",
+          "ground_truth": [
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "sibling(Who, 'Emily Jones')",
+          "predicted": [
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0047",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Robert Williams's father?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "father(Who, 'Robert Williams')",
+          "predicted": [
+            "Mike Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0051",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Jacob Jones's maternal grandfather?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "maternal_grandfather(Who, 'Jacob Jones')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0053",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Mia Johnson's maternal grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "maternal_grandfather(Who, 'Mia Johnson')",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0057",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Kimberly Johnson's paternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "prolog_query": "paternal_grandmother(Who, 'Kimberly Johnson')",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0060",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Scott Jones's paternal aunt (FZ)?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "paternal_aunt(Who, 'Scott Jones')",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0068",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Lisa Williams's paternal grandmother?",
+          "ground_truth": "Olga Williams",
+          "prolog_query": "paternal_grandmother(Who, 'Lisa Williams')",
+          "predicted": [
+            "Olga Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0072",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Nicholas Williams's paternal grandmother?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "paternal_grandmother(Who, 'Nicholas Williams')",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0085",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Samantha Williams's paternal aunt (FZ)?",
+          "ground_truth": "Patricia Williams",
+          "prolog_query": "paternal_aunt(Who, 'Samantha Williams')",
+          "predicted": [
+            "Patricia Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0091",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Emily Jones's maternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "prolog_query": "maternal_grandmother(Who, 'Emily Jones')",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0092",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Jacob Jones's maternal aunt (MZ)?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "maternal_aunt(Who, 'Jacob Jones')",
+          "predicted": [
+            "Lisa Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0095",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Justin Williams's paternal uncle (FB)?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "paternal_uncle(Who, 'Justin Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0103",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Patricia Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(F, 'Patricia Williams'), brother(B, F), parent(B, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0106",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Raymond Williams's paternal great-grandfather?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "paternal_grandfather(Who, 'Raymond Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0108",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Jacob Jones's paternal great-grandfather?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "paternal_grandfather(Who, 'Jacob Jones')",
+          "predicted": [
+            "Brian Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0115",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Samantha Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "maternal_grandmother(Who, 'Samantha Williams')",
+          "predicted": [
+            "Amelia Smith"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0117",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Mark Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(F, 'Mark Williams'), brother(B, F), parent(B, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0123",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Jerry Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "maternal_grandfather(Who, 'Jerry Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0135",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Melissa Jones's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Donna Jones",
+            "Jacob Jones",
+            "Jeffrey Jones"
+          ],
+          "prolog_query": "father(F, 'Melissa Jones'), brother(F, B), parent(B, Who)",
+          "predicted": [
+            "Donna Jones",
+            "Jacob Jones",
+            "Jeffrey Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0139",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Kimberly Johnson's maternal great-grandfather?",
+          "ground_truth": "Paul Brown",
+          "prolog_query": "maternal_grandfather(Who, 'Kimberly Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0144",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Jason Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "father(F, 'Jason Williams'), brother(F, B), parent(B, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0150",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Richard Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "maternal_aunt('Richard Williams', Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0156",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Kevin Johnson's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "maternal_aunt(MA, 'Kevin Johnson'), parent(MA, Who)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0163",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "paternal_uncle(Who, 'Thomas Williams'), parent(C, Who), parent(Grandchild, C)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0164",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Alexander Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "paternal_uncle(U, 'Alexander Jones'), parent(C, U), parent(Who, C)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0165",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Richard Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "prolog_query": "paternal_uncle(PU, 'Richard Williams'), parent(PU, Who)",
+          "predicted": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0168",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Jacob Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "father(F, 'Jacob Jones'), paternal_uncle(U, F), parent(U, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0173",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Donna Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "prolog_query": "maternal_aunt(MA, 'Donna Jones'), parent(MA, Who)",
+          "predicted": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0175",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Emily Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "maternal_aunt(MA, 'Emily Jones'), parent(MA, Who)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0180",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Jerry Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(F, 'Jerry Williams'), paternal_uncle(U, F), parent(U, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0185",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Lisa Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Emily Jones",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Melissa Jones",
+            "Nicholas Williams",
+            "Ronald Jones",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "maternal_aunt(A, 'Lisa Williams'), parent(A, C), parent(C, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0191",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Margaret Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "paternal_uncle(U, 'Margaret Jones'), parent(C, U), parent(Who, C)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0208",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Mia Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Mia Johnson')",
+          "predicted": [
+            "Angela Johnson",
+            "Paul Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0210",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Brian Jones's sons?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "son(Who, 'Brian Jones')",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0217",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "How many grandchildren does Anne Brown have?",
+          "ground_truth": 6,
+          "prolog_query": "grandchild(Who, 'Anne Brown')",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones",
+            "Scott Jones"
+          ],
+          "count": 6,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0221",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does George Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'George Johnson')",
+          "predicted": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0233",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Katherine Jones's sisters?",
+          "ground_truth": [
+            "Brian Jones",
+            "Joshua Jones"
+          ],
+          "prolog_query": "sister(Who, 'Katherine Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0236",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Mike Williams's sons?",
+          "ground_truth": [
+            "Larry Williams",
+            "Robert Williams"
+          ],
+          "prolog_query": "son(Who, 'Mike Williams')",
+          "predicted": [
+            "Larry Williams",
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0237",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Melissa Jones's brothers?",
+          "ground_truth": [
+            "Ronald Jones"
+          ],
+          "prolog_query": "sibling(Who, 'Melissa Jones'), man(Who)",
+          "predicted": [
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0239",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Jason Williams's brothers?",
+          "ground_truth": [
+            "Jerry Williams"
+          ],
+          "prolog_query": "sibling(Who, 'Jason Williams'), man(Who)",
+          "predicted": [
+            "Jerry Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0247",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Paul Johnson's sons?",
+          "ground_truth": [
+            "Kevin Johnson"
+          ],
+          "prolog_query": "son(Who, 'Paul Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0253",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Donna Jones have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Donna Jones')",
+          "predicted": [
+            "Jacob Jones",
+            "Jeffrey Jones"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0255",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many children does Katherine Jones have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'Katherine Jones')",
+          "predicted": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0257",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Thomas Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Thomas Williams')",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0258",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Kimberly Johnson's brothers?",
+          "ground_truth": [
+            "Kevin Johnson"
+          ],
+          "prolog_query": "sibling(Who, 'Kimberly Johnson'), man(Who)",
+          "predicted": [
+            "Kevin Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0262",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Mary Smith's daughters?",
+          "ground_truth": [
+            "Abigail Smith",
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "daughter(Who, 'Mary Smith')",
+          "predicted": [
+            "Abigail Smith",
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0265",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Nicholas Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Nicholas Williams')",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0282",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Robert Williams's sisters?",
+          "ground_truth": [
+            "Larry Williams"
+          ],
+          "prolog_query": "sister(Who, 'Robert Williams')",
+          "predicted": [
+            "Olivia Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0290",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Scott Jones have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Scott Jones')",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0293",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "How many grandchildren does Katherine Jones have?",
+          "ground_truth": 6,
+          "prolog_query": "grandchild(Who, 'Katherine Jones')",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "count": 6,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0299",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Patricia Williams's sisters?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams"
+          ],
+          "prolog_query": "sister(Who, 'Patricia Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0300",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Katherine Jones have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Katherine Jones')",
+          "predicted": [
+            "Brian Jones",
+            "Joshua Jones"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0306",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow system, Thomas Williams is called Jacob Jones's 'cross-uncle'. What is their actual biological relationship?",
+          "ground_truth": "maternal uncle (MB)",
+          "prolog_query": "maternal_uncle('Jacob Jones', 'Thomas Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0307",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who is Jerry Williams's cross-uncle?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "maternal_uncle(Who, 'Jerry Williams')",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0309",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who is Jacob Jones's cross-uncle?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "maternal_uncle(Who, 'Jacob Jones')",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0310",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who is Donna Jones's classificatory mother?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "mother(Who, 'Donna Jones')",
+          "predicted": [
+            "Michelle Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0316",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Ashley Williams's classificatory fathers according to the Crow system.",
+          "ground_truth": "Mark Williams",
+          "prolog_query": "father(Who, 'Ashley Williams')",
+          "predicted": [
+            "Justin Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0317",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Mark Williams's female father (skewed generation)s according to the Crow system.",
+          "ground_truth": "Olivia Williams",
+          "prolog_query": "father(F, 'Mark Williams'), woman(Who), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0319",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Melissa Jones's classificatory mothers according to the Crow system.",
+          "ground_truth": "Mia Johnson",
+          "prolog_query": "mother(Who, 'Melissa Jones')",
+          "predicted": [
+            "Angela Johnson"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0320",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Ronald Jones's cross-uncles according to the Crow system.",
+          "ground_truth": "Paul Johnson",
+          "prolog_query": "maternal_uncle(Who, 'Ronald Jones'), paternal_uncle(Who, 'Ronald Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0322",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Mia Johnson's classificatory mothers according to the Crow system.",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "mother(Who, 'Mia Johnson')",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0323",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who is Betty Williams's classificatory mother?",
+          "ground_truth": "Angela Johnson",
+          "prolog_query": "mother(Who, 'Betty Williams')",
+          "predicted": [
+            "Mia Johnson"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0324",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who are Paul Johnson's female father (skewed generation)s?",
+          "ground_truth": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "prolog_query": "father('Paul Johnson', Who), woman(Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0326",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow system, Lisa Williams is called Jeffrey Jones's 'classificatory mother'. What is their actual biological relationship?",
+          "ground_truth": "maternal aunt (MZ)",
+          "prolog_query": "mother('Lisa Williams', 'Jeffrey Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0330",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Betty Williams's cross-uncles according to the Crow system.",
+          "ground_truth": "Paul Johnson",
+          "prolog_query": "maternal_uncle(Who, 'Betty Williams'), paternal_uncle(Who, 'Betty Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0332",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Margaret Jones's classificatory fathers according to the Crow system.",
+          "ground_truth": "Brian Jones",
+          "prolog_query": "father(Who, 'Margaret Jones')",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0333",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who is Jeffrey Jones's classificatory mother?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "mother(Who, 'Jeffrey Jones')",
+          "predicted": [
+            "Michelle Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0336",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Justin Williams's cross-uncles according to the Crow system.",
+          "ground_truth": [
+            "Brian Jones",
+            "Joshua Jones"
+          ],
+          "prolog_query": "maternal_uncle(Who, 'Justin Williams'), paternal_uncle(Who, 'Justin Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0339",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow system, Olivia Williams is called Patricia Williams's 'female father (skewed generation)'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "maternal_grandmother('Patricia Williams', 'Olivia Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0345",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Richard Williams's classificatory mothers according to the Crow system.",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "prolog_query": "maternal_grandmother(Who, 'Richard Williams'), maternal_aunt(Who, 'Richard Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0346",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Nicholas Williams's female father (skewed generation)s according to the Crow system.",
+          "ground_truth": "Patricia Williams",
+          "prolog_query": "father(F, 'Nicholas Williams'), woman(Who), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0353",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who is Alexander Jones's classificatory father?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "father(Who, 'Alexander Jones')",
+          "predicted": [
+            "Brian Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0354",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow system, Katherine Jones is called Margaret Jones's 'female father (skewed generation)'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "maternal_grandmother('Katherine Jones', 'Margaret Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0355",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow system, Patricia Williams is called Ashley Williams's 'female father (skewed generation)'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "maternal_grandmother('Patricia Williams', 'Ashley Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0356",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who is Lisa Williams's classificatory father?",
+          "ground_truth": "Larry Williams",
+          "prolog_query": "father(Who, 'Lisa Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0360",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow system, Paul Johnson is called Nicholas Williams's 'cross-uncle'. What is their actual biological relationship?",
+          "ground_truth": "maternal uncle (MB)",
+          "prolog_query": "maternal_uncle('Paul Johnson', 'Nicholas Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0361",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Ronald Jones's classificatory fathers according to the Crow system.",
+          "ground_truth": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "father(Who, 'Ronald Jones')",
+          "predicted": [
+            "Alexander Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0362",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Crow system, Lisa Williams, Michelle Williams are called Raymond Williams's 'female father (skewed generation)s'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "parent('Raymond Williams', Who), woman(Who), sibling(Who, 'Lisa Williams'), sibling(Who, 'Michelle Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0364",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "List all of Thomas Williams's female father (skewed generation)s according to the Crow system.",
+          "ground_truth": "Olivia Williams",
+          "prolog_query": "father(F, 'Thomas Williams'), woman(Who), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0374",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "List all of Kimberly Johnson's father/female father (skewed - same as FZ)s according to the Crow system.",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Emily Jones",
+            "Melissa Jones",
+            "Nicholas Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(F, 'Kimberly Johnson'), woman(F), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0379",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who are Nicholas Williams's cross-cousins?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "cousin(Who, 'Nicholas Williams'), paternal_aunt(PA, 'Nicholas Williams'), parent(PA, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0380",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Crow system, Ashley Williams, Betty Williams, Emily Jones, Melissa Jones, Nicholas Williams, Ronald Jones are called Kevin Johnson's 'father/female father (skewed - same as FZ)s'. What is their actual biological relationship?",
+          "ground_truth": "father's sister's child (FZC)",
+          "prolog_query": "father(F, 'Kevin Johnson'), sister(S, F), woman(S), parent(S, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0382",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who are Donna Jones's cross-cousins?",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Donna Jones'), paternal_uncle(PU, 'Donna Jones'), parent(PU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0386",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who are Isabella Jones's father/female father (skewed - same as FZ)s?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "prolog_query": "father(Who, 'Isabella Jones'), woman(Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0390",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who are Samantha Williams's cross-cousins?",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Samantha Williams'), paternal_uncle(PU, 'Samantha Williams'), parent(PU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0405",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Crow system, Alexander Jones, Edward Jones, Isabella Jones, Margaret Jones, Nancy Jones, Scott Jones are called Patricia Williams's 'cross-cousins'. What is their actual biological relationship?",
+          "ground_truth": "mother's brother's child (MBC)",
+          "prolog_query": "cousin(Who, 'Patricia Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0407",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "List all of Donna Jones's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Donna Jones'), maternal_uncle(MU, 'Donna Jones'), parent(MU, Who)",
+          "predicted": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0415",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "List all of Ashley Williams's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "cousin(Who, 'Ashley Williams'), maternal_uncle(MU, 'Ashley Williams'), parent(MU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0420",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "List all of Jason Williams's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Jason Williams'), maternal_uncle(MU, 'Jason Williams'), parent(MU, Who)",
+          "predicted": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0422",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "List all of Emily Jones's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "cousin(Who, 'Emily Jones'), maternal_uncle(MU, 'Emily Jones'), parent(MU, Who) ; paternal_aunt(PA, 'Emily Jones'), parent(PA, Who)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0423",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Crow system, Kevin Johnson, Kimberly Johnson, Stephanie Johnson are called Betty Williams's 'cross-cousins'. What is their actual biological relationship?",
+          "ground_truth": "mother's brother's child (MBC)",
+          "prolog_query": "cousin('Kevin Johnson', 'Betty Williams'), cousin('Kimberly Johnson', 'Betty Williams'), cousin('Stephanie Johnson', 'Betty Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0427",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Crow kinship system, who are Jacob Jones's cross-cousins?",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Jacob Jones'), paternal_uncle(PU, 'Jacob Jones'), parent(PU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        }
+      ]
+    },
+    "context_narrative": {
+      "accuracy": 43.0,
+      "hop_acc": {
+        "1": 75.0,
+        "2": 30.77,
+        "3": 21.74,
+        "4": 50.0
+      },
+      "details": [
+        {
+          "question_id": "crow_0002",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Kimberly Johnson's mother?",
+          "ground_truth": "Margaret Jones",
+          "prolog_query": "mother(Who, 'Kimberly Johnson')",
+          "predicted": [
+            "Margaret Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0003",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Robert Williams's children?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "child(Who, 'Robert Williams')",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0006",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Jessica Johnson's father?",
+          "ground_truth": "Stephen Johnson",
+          "prolog_query": "father(Who, 'Jessica Johnson')",
+          "predicted": [
+            "Stephen Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0007",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Susan Smith's mother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "mother(Who, 'Susan Smith')",
+          "predicted": [
+            "Mary Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0015",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Lisa Williams's father?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "father(Who, 'Lisa Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0016",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Joshua Jones's siblings?",
+          "ground_truth": [
+            "Brian Jones",
+            "Katherine Jones"
+          ],
+          "prolog_query": "sibling(Who, 'Joshua Jones')",
+          "predicted": [
+            "Brian Jones",
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0028",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Jerry Williams's mother?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "mother(Who, 'Jerry Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0033",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Lisa Williams's spouse?",
+          "ground_truth": "Mark Williams",
+          "prolog_query": "spouse(Who, 'Lisa Williams')",
+          "predicted": [
+            "Mark Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0045",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Emily Jones's siblings?",
+          "ground_truth": [
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "sibling(Who, 'Emily Jones')",
+          "predicted": [
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0047",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Robert Williams's father?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "father(Who, 'Robert Williams')",
+          "predicted": [
+            "Mike Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0051",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Jacob Jones's maternal grandfather?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "maternal_grandfather(Who, 'Jacob Jones')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0053",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Mia Johnson's maternal grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "maternal_grandfather(Who, 'Mia Johnson')",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0057",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Kimberly Johnson's paternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "prolog_query": "paternal_grandmother(Who, 'Kimberly Johnson')",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0060",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Scott Jones's paternal aunt (FZ)?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "paternal_aunt(Who, 'Scott Jones')",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0068",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Lisa Williams's paternal grandmother?",
+          "ground_truth": "Olga Williams",
+          "prolog_query": "paternal_grandmother(Who, 'Lisa Williams')",
+          "predicted": [
+            "Olga Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0072",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Nicholas Williams's paternal grandmother?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "paternal_grandmother(Who, 'Nicholas Williams')",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0085",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Samantha Williams's paternal aunt (FZ)?",
+          "ground_truth": "Patricia Williams",
+          "prolog_query": "paternal_aunt(Who, 'Samantha Williams')",
+          "predicted": [
+            "Patricia Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0091",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Emily Jones's maternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "prolog_query": "maternal_grandmother(Who, 'Emily Jones')",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0092",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Jacob Jones's maternal aunt (MZ)?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "maternal_aunt(Who, 'Jacob Jones')",
+          "predicted": [
+            "Lisa Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0095",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Justin Williams's paternal uncle (FB)?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "paternal_uncle(Who, 'Justin Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0103",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Patricia Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(F, 'Patricia Williams'), brother(B, F), parent(B, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0106",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Raymond Williams's paternal great-grandfather?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "paternal_grandfather(Who, 'Raymond Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0108",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Jacob Jones's paternal great-grandfather?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "paternal_grandfather(Who, 'Jacob Jones')",
+          "predicted": [
+            "Brian Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0115",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Samantha Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "maternal_grandmother(Who, 'Samantha Williams')",
+          "predicted": [
+            "Amelia Smith"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0117",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Mark Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(F, 'Mark Williams'), brother(B, F), parent(B, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0123",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Jerry Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "maternal_grandfather(Who, 'Jerry Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0135",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Melissa Jones's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Donna Jones",
+            "Jacob Jones",
+            "Jeffrey Jones"
+          ],
+          "prolog_query": "father(F, 'Melissa Jones'), brother(F, B), parent(B, Who)",
+          "predicted": [
+            "Donna Jones",
+            "Jacob Jones",
+            "Jeffrey Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0139",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Kimberly Johnson's maternal great-grandfather?",
+          "ground_truth": "Paul Brown",
+          "prolog_query": "maternal_grandfather(Who, 'Kimberly Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0144",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Jason Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "father(F, 'Jason Williams'), brother(F, B), parent(B, Who)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0150",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Richard Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "maternal_aunt(Who, 'Richard Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0156",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Kevin Johnson's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "maternal_aunt(MA, 'Kevin Johnson'), parent(MA, Who)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0163",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "paternal_uncle(Who, 'Thomas Williams'), parent(C, Who), parent(Grandchild, C)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0164",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Alexander Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "paternal_uncle(U, 'Alexander Jones'), parent(C, U), parent(Who, C)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0165",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Richard Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "prolog_query": "paternal_uncle(PU, 'Richard Williams'), parent(PU, Who)",
+          "predicted": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0168",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Jacob Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "father(F, 'Jacob Jones'), paternal_uncle(U, F), parent(U, Who)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0173",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Donna Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "prolog_query": "maternal_aunt(MA, 'Donna Jones'), parent(MA, Who)",
+          "predicted": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0175",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Emily Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "maternal_aunt(MA, 'Emily Jones'), parent(MA, Who)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0180",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Jerry Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(F, 'Jerry Williams'), paternal_uncle(U, F), parent(U, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0185",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Lisa Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Emily Jones",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Melissa Jones",
+            "Nicholas Williams",
+            "Ronald Jones",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "maternal_aunt(A, 'Lisa Williams'), parent(A, C), parent(C, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0191",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Margaret Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "paternal_uncle(U, 'Margaret Jones'), parent(C, U), parent(Who, C)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0208",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Mia Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Mia Johnson')",
+          "predicted": [
+            "Angela Johnson",
+            "Paul Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0210",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Brian Jones's sons?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "son(Who, 'Brian Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0217",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "How many grandchildren does Anne Brown have?",
+          "ground_truth": 6,
+          "prolog_query": "grandchild(Who, 'Anne Brown')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0221",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does George Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'George Johnson')",
+          "predicted": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0233",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Katherine Jones's sisters?",
+          "ground_truth": [
+            "Brian Jones",
+            "Joshua Jones"
+          ],
+          "prolog_query": "sister(Who, 'Katherine Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0236",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Mike Williams's sons?",
+          "ground_truth": [
+            "Larry Williams",
+            "Robert Williams"
+          ],
+          "prolog_query": "son(Who, 'Mike Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0237",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Melissa Jones's brothers?",
+          "ground_truth": [
+            "Ronald Jones"
+          ],
+          "prolog_query": "sibling(Who, 'Melissa Jones'), man(Who)",
+          "predicted": [
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0239",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Jason Williams's brothers?",
+          "ground_truth": [
+            "Jerry Williams"
+          ],
+          "prolog_query": "sibling(Who, 'Jason Williams'), man(Who)",
+          "predicted": [
+            "Jerry Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0247",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Paul Johnson's sons?",
+          "ground_truth": [
+            "Kevin Johnson"
+          ],
+          "prolog_query": "son(Who, 'Paul Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0253",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Donna Jones have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Donna Jones')",
+          "predicted": [
+            "Jacob Jones",
+            "Jeffrey Jones"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0255",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many children does Katherine Jones have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'Katherine Jones')",
+          "predicted": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0257",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Thomas Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Thomas Williams')",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0258",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Kimberly Johnson's brothers?",
+          "ground_truth": [
+            "Kevin Johnson"
+          ],
+          "prolog_query": "sibling(Who, 'Kimberly Johnson'), man(Who)",
+          "predicted": [
+            "Kevin Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0262",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Mary Smith's daughters?",
+          "ground_truth": [
+            "Abigail Smith",
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "daughter(Who, 'Mary Smith')",
+          "predicted": [
+            "Abigail Smith",
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0265",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Nicholas Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Nicholas Williams')",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0282",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Robert Williams's sisters?",
+          "ground_truth": [
+            "Larry Williams"
+          ],
+          "prolog_query": "sister(Who, 'Robert Williams')",
+          "predicted": [
+            "Olivia Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0290",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Scott Jones have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Scott Jones')",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0293",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "How many grandchildren does Katherine Jones have?",
+          "ground_truth": 6,
+          "prolog_query": "grandchild(Who, 'Katherine Jones')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0299",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Patricia Williams's sisters?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams"
+          ],
+          "prolog_query": "sister(Who, 'Patricia Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0300",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Katherine Jones have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Katherine Jones')",
+          "predicted": [
+            "Brian Jones",
+            "Joshua Jones"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0306",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Thomas Williams is called Jacob Jones's 'cross-uncle'. What is their actual biological relationship?",
+          "ground_truth": "maternal uncle (MB)",
+          "prolog_query": "maternal_uncle('Jacob Jones', 'Thomas Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0307",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who is Jerry Williams's cross-uncle?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "maternal_uncle(Who, 'Jerry Williams')",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0309",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who is Jacob Jones's cross-uncle?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "maternal_uncle(Who, 'Jacob Jones')",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0310",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who is Donna Jones's classificatory mother?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "mother(Who, 'Donna Jones')",
+          "predicted": [
+            "Michelle Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0316",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Ashley Williams's classificatory fathers according to the Crow system.",
+          "ground_truth": "Mark Williams",
+          "prolog_query": "father(Who, 'Ashley Williams')",
+          "predicted": [
+            "Justin Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0317",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Mark Williams's female father (skewed generation)s according to the Crow system.",
+          "ground_truth": "Olivia Williams",
+          "prolog_query": "father(F, 'Mark Williams'), woman(Who), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0319",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Melissa Jones's classificatory mothers according to the Crow system.",
+          "ground_truth": "Mia Johnson",
+          "prolog_query": "mother(Who, 'Melissa Jones')",
+          "predicted": [
+            "Angela Johnson"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0320",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Ronald Jones's cross-uncles according to the Crow system.",
+          "ground_truth": "Paul Johnson",
+          "prolog_query": "maternal_uncle(Who, 'Ronald Jones'), paternal_uncle(Who, 'Ronald Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0322",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Mia Johnson's classificatory mothers according to the Crow system.",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "mother(Who, 'Mia Johnson')",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0323",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who is Betty Williams's classificatory mother?",
+          "ground_truth": "Angela Johnson",
+          "prolog_query": "mother(Who, 'Betty Williams')",
+          "predicted": [
+            "Mia Johnson"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0324",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who are Paul Johnson's female father (skewed generation)s?",
+          "ground_truth": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "prolog_query": "father('Paul Johnson', Who), woman(Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0326",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Lisa Williams is called Jeffrey Jones's 'classificatory mother'. What is their actual biological relationship?",
+          "ground_truth": "maternal aunt (MZ)",
+          "prolog_query": "mother('Lisa Williams', 'Jeffrey Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0330",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Betty Williams's cross-uncles according to the Crow system.",
+          "ground_truth": "Paul Johnson",
+          "prolog_query": "maternal_uncle(Who, 'Betty Williams'), paternal_uncle(Who, 'Betty Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0332",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Margaret Jones's classificatory fathers according to the Crow system.",
+          "ground_truth": "Brian Jones",
+          "prolog_query": "father(Who, 'Margaret Jones')",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0333",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who is Jeffrey Jones's classificatory mother?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "mother(Who, 'Jeffrey Jones')",
+          "predicted": [
+            "Michelle Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0336",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Justin Williams's cross-uncles according to the Crow system.",
+          "ground_truth": [
+            "Brian Jones",
+            "Joshua Jones"
+          ],
+          "prolog_query": "maternal_uncle(Who, 'Justin Williams'), paternal_uncle(Who, 'Justin Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0339",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Olivia Williams is called Patricia Williams's 'female father (skewed generation)'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "maternal_grandmother('Patricia Williams', 'Olivia Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0345",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Richard Williams's classificatory mothers according to the Crow system.",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "prolog_query": "maternal_grandmother(Who, 'Richard Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0346",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Nicholas Williams's female father (skewed generation)s according to the Crow system.",
+          "ground_truth": "Patricia Williams",
+          "prolog_query": "father(F, 'Nicholas Williams'), woman(Who), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0353",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who is Alexander Jones's classificatory father?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "father(Who, 'Alexander Jones')",
+          "predicted": [
+            "Brian Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0354",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Katherine Jones is called Margaret Jones's 'female father (skewed generation)'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "maternal_grandmother('Katherine Jones', 'Margaret Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0355",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Patricia Williams is called Ashley Williams's 'female father (skewed generation)'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "maternal_grandmother('Patricia Williams', 'Ashley Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0356",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who is Lisa Williams's classificatory father?",
+          "ground_truth": "Larry Williams",
+          "prolog_query": "father(Who, 'Lisa Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0360",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Paul Johnson is called Nicholas Williams's 'cross-uncle'. What is their actual biological relationship?",
+          "ground_truth": "maternal uncle (MB)",
+          "prolog_query": "maternal_uncle('Paul Johnson', 'Nicholas Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0361",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Ronald Jones's classificatory fathers according to the Crow system.",
+          "ground_truth": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "father(Who, 'Ronald Jones')",
+          "predicted": [
+            "Alexander Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0362",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Lisa Williams, Michelle Williams are called Raymond Williams's 'female father (skewed generation)s'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "parent('Raymond Williams', Who), woman(Who), sibling(Who, 'Lisa Williams'), sibling(Who, 'Michelle Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0364",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "List all of Thomas Williams's female father (skewed generation)s according to the Crow system.",
+          "ground_truth": "Olivia Williams",
+          "prolog_query": "father(F, 'Thomas Williams'), woman(Who), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0374",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "List all of Kimberly Johnson's father/female father (skewed - same as FZ)s according to the Crow system.",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Emily Jones",
+            "Melissa Jones",
+            "Nicholas Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(F, 'Kimberly Johnson'), woman(F), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0379",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who are Nicholas Williams's cross-cousins?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "cousin(Who, 'Nicholas Williams'), paternal_aunt(PA, 'Nicholas Williams'), parent(PA, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0380",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Ashley Williams, Betty Williams, Emily Jones, Melissa Jones, Nicholas Williams, Ronald Jones are called Kevin Johnson's 'father/female father (skewed - same as FZ)s'. What is their actual biological relationship?",
+          "ground_truth": "father's sister's child (FZC)",
+          "prolog_query": "father(F, 'Kevin Johnson'), sister(S, F), woman(S), parent(S, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0382",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who are Donna Jones's cross-cousins?",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Donna Jones'), paternal_uncle(PU, 'Donna Jones'), parent(PU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0386",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who are Isabella Jones's father/female father (skewed - same as FZ)s?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "prolog_query": "father(Who, 'Isabella Jones'), woman(Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0390",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who are Samantha Williams's cross-cousins?",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Samantha Williams'), paternal_uncle(PU, 'Samantha Williams'), parent(PU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0405",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Alexander Jones, Edward Jones, Isabella Jones, Margaret Jones, Nancy Jones, Scott Jones are called Patricia Williams's 'cross-cousins'. What is their actual biological relationship?",
+          "ground_truth": "mother's brother's child (MBC)",
+          "prolog_query": "cousin(Who, 'Patricia Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0407",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "List all of Donna Jones's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Donna Jones'), maternal_uncle(MU, 'Donna Jones'), parent(MU, Who)",
+          "predicted": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0415",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "List all of Ashley Williams's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "cousin(Who, 'Ashley Williams'), maternal_uncle(MU, 'Ashley Williams'), parent(MU, Who)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0420",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "List all of Jason Williams's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Jason Williams'), maternal_uncle(MU, 'Jason Williams'), parent(MU, Who)",
+          "predicted": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0422",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "List all of Emily Jones's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "cousin(Who, 'Emily Jones'), maternal_uncle(MU, 'Emily Jones'), parent(MU, Who) ; paternal_aunt(PA, 'Emily Jones'), parent(PA, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0423",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Crow system, Kevin Johnson, Kimberly Johnson, Stephanie Johnson are called Betty Williams's 'cross-cousins'. What is their actual biological relationship?",
+          "ground_truth": "mother's brother's child (MBC)",
+          "prolog_query": "cousin('Kevin Johnson', 'Betty Williams'), cousin('Kimberly Johnson', 'Betty Williams'), cousin('Stephanie Johnson', 'Betty Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0427",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Crow kinship system, who are Jacob Jones's cross-cousins?",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Jacob Jones'), paternal_uncle(PU, 'Jacob Jones'), parent(PU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        }
+      ]
+    },
+    "context_distractor": {
+      "accuracy": 36.0,
+      "hop_acc": {
+        "1": 67.86,
+        "2": 28.21,
+        "3": 8.7,
+        "4": 40.0
+      },
+      "details": [
+        {
+          "question_id": "crow_0002",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Kimberly Johnson's mother?",
+          "ground_truth": "Margaret Jones",
+          "prolog_query": "mother(Who, 'Kimberly Johnson')",
+          "predicted": [
+            "Margaret Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0003",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Robert Williams's children?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "child(Who, 'Robert Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0006",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Jessica Johnson's father?",
+          "ground_truth": "Stephen Johnson",
+          "prolog_query": "father(Who, 'Jessica Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0007",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Susan Smith's mother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "mother(Who, 'Susan Smith')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0015",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Lisa Williams's father?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "father(Who, 'Lisa Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0016",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Joshua Jones's siblings?",
+          "ground_truth": [
+            "Brian Jones",
+            "Katherine Jones"
+          ],
+          "prolog_query": "sibling(Who, 'Joshua Jones')",
+          "predicted": [
+            "Brian Jones",
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0028",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Jerry Williams's mother?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "mother(Who, 'Jerry Williams')",
+          "predicted": [
+            "Lisa Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0033",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Lisa Williams's spouse?",
+          "ground_truth": "Mark Williams",
+          "prolog_query": "spouse(Who, 'Lisa Williams')",
+          "predicted": [
+            "Mark Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0045",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Emily Jones's siblings?",
+          "ground_truth": [
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "sibling(Who, 'Emily Jones')",
+          "predicted": [
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0047",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Robert Williams's father?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "father(Who, 'Robert Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0051",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Jacob Jones's maternal grandfather?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "maternal_grandfather(Who, 'Jacob Jones')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0053",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Mia Johnson's maternal grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "maternal_grandfather(Who, 'Mia Johnson')",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0057",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Kimberly Johnson's paternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "prolog_query": "paternal_grandmother(Who, 'Kimberly Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0060",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Scott Jones's paternal aunt (FZ)?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "paternal_aunt(Who, 'Scott Jones')",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0068",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Lisa Williams's paternal grandmother?",
+          "ground_truth": "Olga Williams",
+          "prolog_query": "paternal_grandmother(Who, 'Lisa Williams')",
+          "predicted": [
+            "Olga Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0072",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Nicholas Williams's paternal grandmother?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "paternal_grandmother(Who, 'Nicholas Williams')",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0085",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Samantha Williams's paternal aunt (FZ)?",
+          "ground_truth": "Patricia Williams",
+          "prolog_query": "paternal_aunt(Who, 'Samantha Williams')",
+          "predicted": [
+            "Patricia Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0091",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Emily Jones's maternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "prolog_query": "maternal_grandmother(Who, 'Emily Jones')",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0092",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Jacob Jones's maternal aunt (MZ)?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "maternal_aunt(Who, 'Jacob Jones')",
+          "predicted": [
+            "Lisa Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0095",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Justin Williams's paternal uncle (FB)?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "paternal_uncle(Who, 'Justin Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0103",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Patricia Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(F, 'Patricia Williams'), brother(B, F), parent(B, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0106",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Raymond Williams's paternal great-grandfather?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "paternal_grandfather(Who, 'Raymond Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0108",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Jacob Jones's paternal great-grandfather?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "paternal_grandfather(Who, 'Jacob Jones')",
+          "predicted": [
+            "Brian Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0115",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Samantha Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "maternal_grandmother(Who, 'Samantha Williams')",
+          "predicted": [
+            "Amelia Smith"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0117",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Mark Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(F, 'Mark Williams'), brother(B, F), parent(B, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0123",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Jerry Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "maternal_grandfather(Who, 'Jerry Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0135",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Melissa Jones's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Donna Jones",
+            "Jacob Jones",
+            "Jeffrey Jones"
+          ],
+          "prolog_query": "father(F, 'Melissa Jones'), brother(F, B), parent(B, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0139",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Kimberly Johnson's maternal great-grandfather?",
+          "ground_truth": "Paul Brown",
+          "prolog_query": "maternal_grandfather(Who, 'Kimberly Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0144",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Jason Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "father(F, 'Jason Williams'), brother(F, B), parent(B, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0150",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Richard Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "maternal_aunt(Who, 'Richard Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0156",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Kevin Johnson's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "maternal_aunt(MA, 'Kevin Johnson'), parent(MA, Who)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0163",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "paternal_uncle(Who, 'Thomas Williams'), parent(C, Who), parent(Grandchild, C)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0164",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Alexander Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "paternal_uncle(U, 'Alexander Jones'), parent(C, U), parent(Who, C)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0165",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Richard Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "prolog_query": "paternal_uncle(PU, 'Richard Williams'), parent(PU, Who)",
+          "predicted": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0168",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Jacob Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "father(F, 'Jacob Jones'), paternal_uncle(U, F), parent(U, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0173",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Donna Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "prolog_query": "maternal_aunt(MA, 'Donna Jones'), parent(MA, Who)",
+          "predicted": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0175",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Emily Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "maternal_aunt(MA, 'Emily Jones'), parent(MA, Who)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0180",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Jerry Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(F, 'Jerry Williams'), paternal_uncle(U, F), parent(U, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0185",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Lisa Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Emily Jones",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Melissa Jones",
+            "Nicholas Williams",
+            "Ronald Jones",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "maternal_aunt(A, 'Lisa Williams'), parent(A, C), parent(C, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0191",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Margaret Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "paternal_uncle(U, 'Margaret Jones'), parent(C, U), parent(Who, C)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0208",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Mia Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Mia Johnson')",
+          "predicted": [
+            "Angela Johnson",
+            "Paul Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0210",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Brian Jones's sons?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "son(Who, 'Brian Jones')",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0217",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "How many grandchildren does Anne Brown have?",
+          "ground_truth": 6,
+          "prolog_query": "grandchild(Who, 'Anne Brown')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0221",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does George Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'George Johnson')",
+          "predicted": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0233",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Katherine Jones's sisters?",
+          "ground_truth": [
+            "Brian Jones",
+            "Joshua Jones"
+          ],
+          "prolog_query": "sister(Who, 'Katherine Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0236",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Mike Williams's sons?",
+          "ground_truth": [
+            "Larry Williams",
+            "Robert Williams"
+          ],
+          "prolog_query": "son(Who, 'Mike Williams')",
+          "predicted": [
+            "Larry Williams",
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0237",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Melissa Jones's brothers?",
+          "ground_truth": [
+            "Ronald Jones"
+          ],
+          "prolog_query": "sibling(Who, 'Melissa Jones'), man(Who)",
+          "predicted": [
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0239",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Jason Williams's brothers?",
+          "ground_truth": [
+            "Jerry Williams"
+          ],
+          "prolog_query": "sibling(Who, 'Jason Williams'), man(Who)",
+          "predicted": [
+            "Jerry Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0247",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Paul Johnson's sons?",
+          "ground_truth": [
+            "Kevin Johnson"
+          ],
+          "prolog_query": "son(Who, 'Paul Johnson')",
+          "predicted": [
+            "Kevin Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0253",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Donna Jones have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Donna Jones')",
+          "predicted": [
+            "Jacob Jones",
+            "Jeffrey Jones"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0255",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many children does Katherine Jones have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'Katherine Jones')",
+          "predicted": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0257",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Thomas Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Thomas Williams')",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0258",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Kimberly Johnson's brothers?",
+          "ground_truth": [
+            "Kevin Johnson"
+          ],
+          "prolog_query": "sibling(Who, 'Kimberly Johnson'), man(Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0262",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Mary Smith's daughters?",
+          "ground_truth": [
+            "Abigail Smith",
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "daughter(Who, 'Mary Smith')",
+          "predicted": [
+            "Abigail Smith",
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0265",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Nicholas Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Nicholas Williams')",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0282",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Robert Williams's sisters?",
+          "ground_truth": [
+            "Larry Williams"
+          ],
+          "prolog_query": "sister(Who, 'Robert Williams')",
+          "predicted": [
+            "Olivia Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0290",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Scott Jones have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Scott Jones')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0293",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "How many grandchildren does Katherine Jones have?",
+          "ground_truth": 6,
+          "prolog_query": "grandchild(Who, 'Katherine Jones')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0299",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Patricia Williams's sisters?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams"
+          ],
+          "prolog_query": "sister(Who, 'Patricia Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0300",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Katherine Jones have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Katherine Jones')",
+          "predicted": [
+            "Brian Jones",
+            "Joshua Jones"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0306",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Thomas Williams is called Jacob Jones's 'cross-uncle'. What is their actual biological relationship?",
+          "ground_truth": "maternal uncle (MB)",
+          "prolog_query": "maternal_uncle('Jacob Jones', 'Thomas Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0307",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who is Jerry Williams's cross-uncle?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "maternal_uncle(Who, 'Jerry Williams')",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0309",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who is Jacob Jones's cross-uncle?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "maternal_uncle(Who, 'Jacob Jones')",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0310",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who is Donna Jones's classificatory mother?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "mother(Who, 'Donna Jones')",
+          "predicted": [
+            "Michelle Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0316",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Ashley Williams's classificatory fathers according to the Crow system.",
+          "ground_truth": "Mark Williams",
+          "prolog_query": "father(Who, 'Ashley Williams')",
+          "predicted": [
+            "Justin Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0317",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Mark Williams's female father (skewed generation)s according to the Crow system.",
+          "ground_truth": "Olivia Williams",
+          "prolog_query": "father(F, 'Mark Williams'), woman(Who), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0319",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Melissa Jones's classificatory mothers according to the Crow system.",
+          "ground_truth": "Mia Johnson",
+          "prolog_query": "mother(Who, 'Melissa Jones')",
+          "predicted": [
+            "Angela Johnson"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0320",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Ronald Jones's cross-uncles according to the Crow system.",
+          "ground_truth": "Paul Johnson",
+          "prolog_query": "maternal_uncle(Who, 'Ronald Jones'), paternal_uncle(Who, 'Ronald Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0322",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Mia Johnson's classificatory mothers according to the Crow system.",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "mother(Who, 'Mia Johnson')",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0323",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who is Betty Williams's classificatory mother?",
+          "ground_truth": "Angela Johnson",
+          "prolog_query": "mother(Who, 'Betty Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0324",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who are Paul Johnson's female father (skewed generation)s?",
+          "ground_truth": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "prolog_query": "father('Paul Johnson', Who), woman(Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0326",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Lisa Williams is called Jeffrey Jones's 'classificatory mother'. What is their actual biological relationship?",
+          "ground_truth": "maternal aunt (MZ)",
+          "prolog_query": "mother('Lisa Williams', 'Jeffrey Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0330",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Betty Williams's cross-uncles according to the Crow system.",
+          "ground_truth": "Paul Johnson",
+          "prolog_query": "maternal_uncle(Who, 'Betty Williams'), paternal_uncle(Who, 'Betty Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0332",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Margaret Jones's classificatory fathers according to the Crow system.",
+          "ground_truth": "Brian Jones",
+          "prolog_query": "father(Who, 'Margaret Jones')",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0333",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who is Jeffrey Jones's classificatory mother?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "mother(Who, 'Jeffrey Jones')",
+          "predicted": [
+            "Michelle Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0336",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Justin Williams's cross-uncles according to the Crow system.",
+          "ground_truth": [
+            "Brian Jones",
+            "Joshua Jones"
+          ],
+          "prolog_query": "maternal_uncle(Who, 'Justin Williams'), paternal_uncle(Who, 'Justin Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0339",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Olivia Williams is called Patricia Williams's 'female father (skewed generation)'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "maternal_grandmother('Patricia Williams', 'Olivia Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0345",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Richard Williams's classificatory mothers according to the Crow system.",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "prolog_query": "maternal_grandmother(Who, 'Richard Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0346",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Nicholas Williams's female father (skewed generation)s according to the Crow system.",
+          "ground_truth": "Patricia Williams",
+          "prolog_query": "father(F, 'Nicholas Williams'), woman(Who), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0353",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who is Alexander Jones's classificatory father?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "father(Who, 'Alexander Jones')",
+          "predicted": [
+            "Brian Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0354",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Katherine Jones is called Margaret Jones's 'female father (skewed generation)'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "maternal_grandmother('Katherine Jones', 'Margaret Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0355",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Patricia Williams is called Ashley Williams's 'female father (skewed generation)'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "maternal_grandmother('Patricia Williams', 'Ashley Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0356",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who is Lisa Williams's classificatory father?",
+          "ground_truth": "Larry Williams",
+          "prolog_query": "father(Who, 'Lisa Williams')",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0360",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Paul Johnson is called Nicholas Williams's 'cross-uncle'. What is their actual biological relationship?",
+          "ground_truth": "maternal uncle (MB)",
+          "prolog_query": "maternal_uncle('Paul Johnson', 'Nicholas Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0361",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Ronald Jones's classificatory fathers according to the Crow system.",
+          "ground_truth": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "father(Who, 'Ronald Jones')",
+          "predicted": [
+            "Alexander Jones"
+          ],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0362",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Lisa Williams, Michelle Williams are called Raymond Williams's 'female father (skewed generation)s'. What is their actual biological relationship?",
+          "ground_truth": "paternal aunt (FZ)",
+          "prolog_query": "parent('Raymond Williams', Who), woman(Who), sibling(Who, 'Lisa Williams'), sibling(Who, 'Michelle Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0364",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "List all of Thomas Williams's female father (skewed generation)s according to the Crow system.",
+          "ground_truth": "Olivia Williams",
+          "prolog_query": "father(F, 'Thomas Williams'), woman(Who), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0374",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "List all of Kimberly Johnson's father/female father (skewed - same as FZ)s according to the Crow system.",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Emily Jones",
+            "Melissa Jones",
+            "Nicholas Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(F, 'Kimberly Johnson'), woman(F), parent(F, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0379",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who are Nicholas Williams's cross-cousins?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "cousin(Who, 'Nicholas Williams'), paternal_aunt(PA, 'Nicholas Williams'), parent(PA, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0380",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Ashley Williams, Betty Williams, Emily Jones, Melissa Jones, Nicholas Williams, Ronald Jones are called Kevin Johnson's 'father/female father (skewed - same as FZ)s'. What is their actual biological relationship?",
+          "ground_truth": "father's sister's child (FZC)",
+          "prolog_query": "father(F, 'Kevin Johnson'), sister(S, F), woman(S), parent(S, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0382",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who are Donna Jones's cross-cousins?",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Donna Jones'), paternal_uncle(PU, 'Donna Jones'), parent(PU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0386",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who are Isabella Jones's father/female father (skewed - same as FZ)s?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "prolog_query": "father(Who, 'Isabella Jones'), woman(Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0390",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who are Samantha Williams's cross-cousins?",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Samantha Williams'), paternal_uncle(PU, 'Samantha Williams'), parent(PU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0405",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Alexander Jones, Edward Jones, Isabella Jones, Margaret Jones, Nancy Jones, Scott Jones are called Patricia Williams's 'cross-cousins'. What is their actual biological relationship?",
+          "ground_truth": "mother's brother's child (MBC)",
+          "prolog_query": "cousin(Who, 'Patricia Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0407",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "List all of Donna Jones's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Donna Jones'), maternal_uncle(MU, 'Donna Jones'), parent(MU, Who)",
+          "predicted": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0415",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "List all of Ashley Williams's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "cousin(Who, 'Ashley Williams'), maternal_uncle(MU, 'Ashley Williams'), parent(MU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0420",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "List all of Jason Williams's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Jason Williams'), maternal_uncle(MU, 'Jason Williams'), parent(MU, Who)",
+          "predicted": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "crow_0422",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "List all of Emily Jones's cross-cousins according to the Crow system.",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "cousin(Who, 'Emily Jones'), maternal_uncle(MU, 'Emily Jones'), parent(MU, Who) ; paternal_aunt(PA, 'Emily Jones'), parent(PA, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0423",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Crow system, Kevin Johnson, Kimberly Johnson, Stephanie Johnson are called Betty Williams's 'cross-cousins'. What is their actual biological relationship?",
+          "ground_truth": "mother's brother's child (MBC)",
+          "prolog_query": "cousin('Kevin Johnson', 'Betty Williams'), cousin('Kimberly Johnson', 'Betty Williams'), cousin('Stephanie Johnson', 'Betty Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "crow_0427",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Crow kinship system, who are Jacob Jones's cross-cousins?",
+          "ground_truth": [
+            "Raymond Williams",
+            "Richard Williams"
+          ],
+          "prolog_query": "cousin(Who, 'Jacob Jones'), paternal_uncle(PU, 'Jacob Jones'), parent(PU, Who)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        }
+      ]
+    }
+  }
+}

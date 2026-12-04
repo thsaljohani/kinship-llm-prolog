@@ -1,0 +1,140 @@
+uncle(X, Y) =  
+- the uncle of Y  
+- the brother of a parent of Y  
+- someone's parent's brother  
+
+aunt(X, Y) =  
+- the aunt of Y  
+- the sister of a parent of Y  
+- someone's parent's sister  
+
+maternal_uncle(X, Y) =  
+- the maternal uncle of Y  
+- the brother of the mother of Y  
+- someone's mother's brother  
+
+maternal_aunt(X, Y) =  
+- the maternal aunt of Y  
+- the sister of the mother of Y  
+- someone's mother's sister  
+
+paternal_uncle(X, Y) =  
+- the paternal uncle of Y  
+- the brother of the father of Y  
+- someone's father's brother  
+
+paternal_aunt(X, Y) =  
+- the paternal aunt of Y  
+- the sister of the father of Y  
+- someone's father's sister  
+
+grandfather(X, Y) =  
+- the grandfather of Y  
+- the father of a parent of Y  
+- someone's parent's father  
+
+grandmother(X, Y) =  
+- the grandmother of Y  
+- the mother of a parent of Y  
+- someone's parent's mother  
+
+maternal_grandfather(X, Y) =  
+- the maternal grandfather of Y  
+- the father of the mother of Y  
+- someone's mother's father  
+
+maternal_grandmother(X, Y) =  
+- the maternal grandmother of Y  
+- the mother of the mother of Y  
+- someone's mother's mother  
+
+paternal_grandfather(X, Y) =  
+- the paternal grandfather of Y  
+- the father of the father of Y  
+- someone's father's father  
+
+paternal_grandmother(X, Y) =  
+- the paternal grandmother of Y  
+- the mother of the father of Y  
+- someone's father's mother  
+
+sibling(X, Y) =  
+- the sibling of Y  
+- someone's sibling  
+- a child of the same parent as Y  
+
+brother(X, Y) =  
+- the brother of Y  
+- someone's brother  
+- a male sibling of Y  
+
+sister(X, Y) =  
+- the sister of Y  
+- someone's sister  
+- a female sibling of Y  
+
+cousin(X, Y) =  
+- the cousin of Y  
+- someone's cousin  
+- a child of a sibling of a parent of Y  
+
+nephew(X, Y) =  
+- the nephew of Y  
+- the son of a sibling of Y  
+- someone's sibling's son  
+
+niece(X, Y) =  
+- the niece of Y  
+- the daughter of a sibling of Y  
+- someone's sibling's daughter  
+
+son(X, Y) =  
+- the son of Y  
+- someone's son  
+- a male child of Y  
+
+daughter(X, Y) =  
+- the daughter of Y  
+- someone's daughter  
+- a female child of Y  
+
+father(X, Y) =  
+- the father of Y  
+- someone's father  
+- a male parent of Y  
+
+mother(X, Y) =  
+- the mother of Y  
+- someone's mother  
+- a female parent of Y  
+
+spouse(X, Y) =  
+- the spouse of Y  
+- someone's spouse  
+- a marriage partner of Y  
+
+---
+
+COMPOSED CHAINS:
+
+To read a possessive chain of several relations spanning multiple generations and turn it into a sequence of predicates linked by shared intermediate variables:
+
+1. Break the chain into individual steps, where each step corresponds to a predicate.
+2. Each step must appear as its own literal.
+3. The last step binds the variable `Who`.
+4. Intermediate people are represented by fresh variables that are shared between consecutive steps.
+5. Prefer using the ready `maternal_*` or `paternal_*` predicates when they exist for uncle/aunt or grandparent steps.
+
+Examples:
+
+- "X's father's sibling's children" = the children of a sibling of the father of X  
+  -> father(F, X), sibling(S, F), parent(S, Who)
+
+- "X's paternal uncle's grandchildren" = the grandchildren of the paternal uncle of X  
+  -> paternal_uncle(U, X), parent(C, U), parent(Who, C)
+
+- "X's maternal grandmother's sister's son" = the son of the sister of the maternal grandmother of X  
+  -> maternal_grandmother(GM, X), sister(S, GM), son(Who, S)
+
+- "X's cousin's father's spouse" = the spouse of the father of the cousin of X  
+  -> cousin(C, X), father(F, C), spouse(Who, F)

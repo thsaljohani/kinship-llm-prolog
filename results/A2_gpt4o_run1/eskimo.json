@@ -1,0 +1,5250 @@
+{
+  "system": "eskimo",
+  "condition": "A2 \u2014 deterministic query decomposition (library generated once)",
+  "model": "gpt-4o-2024-08-06",
+  "n_questions": 100,
+  "n_completed": 100,
+  "results": {
+    "context_template": {
+      "accuracy": 91.0,
+      "hop_acc": {
+        "1": 67.86,
+        "2": 100.0,
+        "3": 100.0,
+        "4": 100.0
+      },
+      "details": [
+        {
+          "question_id": "eskimo_0001",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Justin Williams's father?",
+          "ground_truth": "Larry Williams",
+          "prolog_query": "father(Who, 'Justin Williams')",
+          "predicted": [
+            "Larry Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0005",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Emily Jones's father?",
+          "ground_truth": "Alexander Jones",
+          "prolog_query": "father(Who, 'Emily Jones')",
+          "predicted": [
+            "Alexander Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0008",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Margaret Jones's children?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother('Margaret Jones', Who)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0017",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Mia Johnson's spouse?",
+          "ground_truth": "Justin Williams",
+          "prolog_query": "spouse('Mia Johnson', Who)",
+          "predicted": [
+            "Justin Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0024",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Patricia Williams's mother?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "mother(Who, 'Patricia Williams')",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0028",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Brian Jones's father?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "father(Who, 'Brian Jones')",
+          "predicted": [
+            "Peter Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0029",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Mike Williams's spouse?",
+          "ground_truth": "Olga Williams",
+          "prolog_query": "spouse('Mike Williams', Who)",
+          "predicted": [
+            "Olga Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0036",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Justin Williams's children?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "child(Who, 'Justin Williams')",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0039",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Joshua Jones's spouse?",
+          "ground_truth": "Jenny Brown",
+          "prolog_query": "spouse('Joshua Jones', Who)",
+          "predicted": [
+            "Jenny Brown"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0046",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who is Scott Jones's spouse?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "spouse('Scott Jones', Who)",
+          "predicted": [
+            "Lisa Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0052",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Ronald Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "mother(_MWho, 'Ronald Jones'), brother(Who, _MWho)",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0053",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Mia Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "mother(_MWho, 'Mia Johnson'), sister(Who, _MWho)",
+          "predicted": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0057",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Thomas Williams's paternal uncle (FB)?",
+          "ground_truth": "Larry Williams",
+          "prolog_query": "father(_FWho, 'Thomas Williams'), brother(Who, _FWho)",
+          "predicted": [
+            "Larry Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0062",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Nancy Jones's paternal grandfather?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "father(_FWho, 'Nancy Jones'), father(Who, _FWho)",
+          "predicted": [
+            "Peter Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0066",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Richard Williams's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "prolog_query": "mother(_MWho, 'Richard Williams'), sister(Who, _MWho)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0072",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Raymond Williams's maternal grandmother?",
+          "ground_truth": "Jenny Brown",
+          "prolog_query": "mother(_MWho, 'Raymond Williams'), mother(Who, _MWho)",
+          "predicted": [
+            "Jenny Brown"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0090",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Ronald Jones's paternal uncles (FB)?",
+          "ground_truth": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "father(_FWho, 'Ronald Jones'), brother(Who, _FWho)",
+          "predicted": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0094",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Angela Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "mother(_MWho, 'Angela Johnson'), sister(Who, _MWho)",
+          "predicted": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0095",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who is Kevin Johnson's paternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "prolog_query": "father(_FWho, 'Kevin Johnson'), mother(Who, _FWho)",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0098",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "Who are Paul Johnson's paternal aunts (FZ)?",
+          "ground_truth": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "prolog_query": "father(_FWho, 'Paul Johnson'), sister(Who, _FWho)",
+          "predicted": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0111",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Jason Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Jason Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0113",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0116",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Samantha Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Samantha Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0118",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Samantha Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "father(V0, 'Samantha Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0120",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "prolog_query": "father(_FWho, 'Kevin Johnson'), father(_GPWho, _FWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Eve Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0123",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Kimberly Johnson's maternal great-grandmother?",
+          "ground_truth": "Anne Brown",
+          "prolog_query": "mother(_MWho, 'Kimberly Johnson'), mother(_GPWho, _MWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Anne Brown"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0127",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Donna Jones's paternal great-grandmother?",
+          "ground_truth": "Jane Jones",
+          "prolog_query": "father(_FWho, 'Donna Jones'), father(_GPWho, _FWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Jane Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0131",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jacob Jones'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0135",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who is Samantha Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "mother(_MWho, 'Samantha Williams'), mother(_GPWho, _MWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Mary Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0148",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "Who are Ashley Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0157",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Alexander Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "father(_F0, 'Alexander Jones'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0162",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Jerry Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Jerry Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0167",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Raymond Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "mother(V0, 'Raymond Williams'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0174",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Stephanie Johnson's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "mother(V0, 'Stephanie Johnson'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0176",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Betty Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Betty Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0183",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Mark Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(_F0, 'Mark Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0188",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Thomas Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(_M0, 'Thomas Williams'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0192",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Angela Johnson's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "mother(_M0, 'Angela Johnson'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0196",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Margaret Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(_F0, 'Margaret Jones'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0199",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "Who are Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "father(_F0, 'Thomas Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0214",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Stephanie Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Stephanie Johnson')",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0216",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many children does Mia Johnson have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'Mia Johnson')",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0217",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many children does Abigail Smith have?",
+          "ground_truth": 3,
+          "prolog_query": "parent('Abigail Smith', Who)",
+          "predicted": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0220",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Mia Johnson's brothers?",
+          "ground_truth": [
+            "Paul Johnson"
+          ],
+          "prolog_query": "brother(Who, 'Mia Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0226",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Jerry Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Jerry Williams')",
+          "predicted": [
+            "Jason Williams",
+            "Samantha Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0235",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Paul Johnson's daughters?",
+          "ground_truth": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "daughter(Who, 'Paul Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0243",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Olivia Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Olivia Williams')",
+          "predicted": [
+            "Larry Williams",
+            "Robert Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0244",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Emily Jones's sisters?",
+          "ground_truth": [
+            "Melissa Jones"
+          ],
+          "prolog_query": "sister(Who, 'Emily Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0248",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Mark Williams's daughters?",
+          "ground_truth": [
+            "Samantha Williams"
+          ],
+          "prolog_query": "daughter(Who, 'Mark Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0254",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "How many grandchildren does Peter Jones have?",
+          "ground_truth": 9,
+          "prolog_query": "grandchild(Who, 'Peter Jones')",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Isabella Jones",
+            "Justin Williams",
+            "Margaret Jones",
+            "Mark Williams",
+            "Nancy Jones",
+            "Patricia Williams",
+            "Scott Jones"
+          ],
+          "count": 9,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0264",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "How many grandchildren does Robert Williams have?",
+          "ground_truth": 8,
+          "prolog_query": "grandchild(Who, 'Robert Williams')",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": 8,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0272",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Angela Johnson's sons?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams"
+          ],
+          "prolog_query": "son(Who, 'Angela Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0274",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Michelle Williams's sons?",
+          "ground_truth": [
+            "Ronald Jones"
+          ],
+          "prolog_query": "son(Who, 'Michelle Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0275",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Kevin Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Kevin Johnson')",
+          "predicted": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0279",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many children does John Smith have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'John Smith')",
+          "predicted": [
+            "Abigail Smith",
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0282",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Scott Jones's daughters?",
+          "ground_truth": [
+            "Donna Jones"
+          ],
+          "prolog_query": "daughter(Who, 'Scott Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0286",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Ashley Williams's brothers?",
+          "ground_truth": [
+            "Nicholas Williams"
+          ],
+          "prolog_query": "brother(Who, 'Ashley Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0287",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "Who are Joshua Jones's daughters?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "daughter(Who, 'Joshua Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0291",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does Amelia Smith have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Amelia Smith')",
+          "predicted": [
+            "Abigail Smith",
+            "Susan Smith"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0299",
+          "n_hops": 1,
+          "context_type": "context_template",
+          "question": "How many siblings does George Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'George Johnson')",
+          "predicted": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0301",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jeffrey Jones's maternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "prolog_query": "mother(_MWho, 'Jeffrey Jones'), mother(Who, _MWho)",
+          "predicted": [
+            "Amelia Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0306",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Justin Williams's maternal grandmother?",
+          "ground_truth": "Jane Jones",
+          "prolog_query": "mother(_MWho, 'Justin Williams'), mother(Who, _MWho)",
+          "predicted": [
+            "Jane Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0311",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal grandmother?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "father(_FWho, 'Jason Williams'), mother(Who, _FWho)",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0314",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandfather?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "father(_FWho, 'Richard Williams'), father(Who, _FWho)",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0321",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Emily Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "mother(_MWho, 'Emily Jones'), brother(Who, _MWho)",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0322",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Mia Johnson's maternal grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Mia Johnson'), father(Who, _MWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0328",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Patricia Williams's paternal grandfather?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "father(_FWho, 'Patricia Williams'), father(Who, _FWho)",
+          "predicted": [
+            "Mike Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0339",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "prolog_query": "father(_FWho, 'Richard Williams'), mother(Who, _FWho)",
+          "predicted": [
+            "Amelia Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0341",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Lisa Williams's paternal grandmother?",
+          "ground_truth": "Olga Williams",
+          "prolog_query": "father(_FWho, 'Lisa Williams'), mother(Who, _FWho)",
+          "predicted": [
+            "Olga Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0342",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal uncle (FB)?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "father(_FWho, 'Alexander Jones'), brother(Who, _FWho)",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0347",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal aunt (FZ)?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "father(_FWho, 'Alexander Jones'), sister(Who, _FWho)",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0355",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal uncle (FB)?",
+          "ground_truth": "Justin Williams",
+          "prolog_query": "father(_FWho, 'Jason Williams'), brother(Who, _FWho)",
+          "predicted": [
+            "Justin Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0363",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Stephanie Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "mother(_MWho, 'Stephanie Johnson'), father(Who, _MWho)",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0365",
+          "n_hops": 2,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "mother(_MWho, 'Kevin Johnson'), father(Who, _MWho)",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0367",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jacob Jones'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0368",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0378",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "prolog_query": "father(_FWho, 'Kevin Johnson'), father(_GPWho, _FWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Eve Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0379",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Betty Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "mother(_MWho, 'Betty Williams'), mother(_GPWho, _MWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Mary Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0382",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Isabella Jones's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "father(V0, 'Isabella Jones'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0391",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "mother(V0, 'Edward Jones'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0393",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's paternal great-grandfather?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "father(_FWho, 'Jacob Jones'), father(_GPWho, _FWho), father(Who, _GPWho)",
+          "predicted": [
+            "Peter Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0396",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal great-grandfather?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "father(_FWho, 'Jason Williams'), father(_GPWho, _FWho), father(Who, _GPWho)",
+          "predicted": [
+            "Mike Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0397",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jason Williams'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0398",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Nicholas Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "mother(V0, 'Nicholas Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0403",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Mark Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Mark Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0418",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jerry Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jerry Williams'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0427",
+          "n_hops": 3,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jerry Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Jerry Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0438",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Samantha Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Samantha Williams'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0441",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(_M0, 'Edward Jones'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0444",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Michelle Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(_M0, 'Michelle Williams'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0447",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Scott Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "father(_F0, 'Scott Jones'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0460",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0462",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Richard Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "prolog_query": "father(V0, 'Richard Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0467",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Donna Jones'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0468",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jason Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Jason Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0473",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "father(V0, 'Donna Jones'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0477",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Margaret Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "mother(_M0, 'Margaret Jones'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0479",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "father(_F0, 'Thomas Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0481",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Justin Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(_F0, 'Justin Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0482",
+          "n_hops": 4,
+          "context_type": "context_template",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jeffrey Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "father(V0, 'Jeffrey Jones'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        }
+      ]
+    },
+    "context_narrative": {
+      "accuracy": 89.0,
+      "hop_acc": {
+        "1": 71.43,
+        "2": 92.31,
+        "3": 100.0,
+        "4": 95.65
+      },
+      "details": [
+        {
+          "question_id": "eskimo_0001",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Justin Williams's father?",
+          "ground_truth": "Larry Williams",
+          "prolog_query": "father(Who, 'Justin Williams')",
+          "predicted": [
+            "Larry Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0005",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Emily Jones's father?",
+          "ground_truth": "Alexander Jones",
+          "prolog_query": "father(Who, 'Emily Jones')",
+          "predicted": [
+            "Alexander Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0008",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Margaret Jones's children?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother('Margaret Jones', Who)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0017",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Mia Johnson's spouse?",
+          "ground_truth": "Justin Williams",
+          "prolog_query": "spouse(Who, 'Mia Johnson')",
+          "predicted": [
+            "Justin Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0024",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Patricia Williams's mother?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "mother(Who, 'Patricia Williams')",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0028",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Brian Jones's father?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "father(Who, 'Brian Jones')",
+          "predicted": [
+            "Peter Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0029",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Mike Williams's spouse?",
+          "ground_truth": "Olga Williams",
+          "prolog_query": "spouse('Mike Williams', Who)",
+          "predicted": [
+            "Olga Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0036",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Justin Williams's children?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "parent('Justin Williams', Who)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0039",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Joshua Jones's spouse?",
+          "ground_truth": "Jenny Brown",
+          "prolog_query": "spouse('Joshua Jones', Who)",
+          "predicted": [
+            "Jenny Brown"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0046",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who is Scott Jones's spouse?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "spouse('Scott Jones', Who)",
+          "predicted": [
+            "Lisa Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0052",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Ronald Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "mother(_MWho, 'Ronald Jones'), brother(Who, _MWho)",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0053",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Mia Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "mother(_MWho, 'Mia Johnson'), sister(Who, _MWho)",
+          "predicted": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0057",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Thomas Williams's paternal uncle (FB)?",
+          "ground_truth": "Larry Williams",
+          "prolog_query": "father(_FWho, 'Thomas Williams'), brother(Who, _FWho)",
+          "predicted": [
+            "Larry Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0062",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Nancy Jones's paternal grandfather?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "father(_FWho, 'Nancy Jones'), father(Who, _FWho)",
+          "predicted": [
+            "Peter Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0066",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Richard Williams's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "prolog_query": "mother(_MWho, 'Richard Williams'), sister(Who, _MWho)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0072",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Raymond Williams's maternal grandmother?",
+          "ground_truth": "Jenny Brown",
+          "prolog_query": "mother(_MWho, 'Raymond Williams'), mother(Who, _MWho)",
+          "predicted": [
+            "Jenny Brown"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0090",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Ronald Jones's paternal uncles (FB)?",
+          "ground_truth": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "father(_FWho, 'Ronald Jones'), brother(Who, _FWho)",
+          "predicted": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0094",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Angela Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "mother(_MWho, 'Angela Johnson'), sister(Who, _MWho)",
+          "predicted": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0095",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who is Kevin Johnson's paternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "prolog_query": "father(_FWho, 'Kevin Johnson'), mother(Who, _FWho)",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0098",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "Who are Paul Johnson's paternal aunts (FZ)?",
+          "ground_truth": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "prolog_query": "father(_FWho, 'Paul Johnson'), sister(Who, _FWho)",
+          "predicted": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0111",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Jason Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Jason Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0113",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0116",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Samantha Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Samantha Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0118",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Samantha Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "father(V0, 'Samantha Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0120",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "prolog_query": "father(_FWho, 'Kevin Johnson'), father(_GPWho, _FWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Eve Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0123",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Kimberly Johnson's maternal great-grandmother?",
+          "ground_truth": "Anne Brown",
+          "prolog_query": "mother(_MWho, 'Kimberly Johnson'), mother(_GPWho, _MWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Anne Brown"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0127",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Donna Jones's paternal great-grandmother?",
+          "ground_truth": "Jane Jones",
+          "prolog_query": "father(_FWho, 'Donna Jones'), father(_GPWho, _FWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Jane Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0131",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jacob Jones'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0135",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who is Samantha Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "mother(_MWho, 'Samantha Williams'), mother(_GPWho, _MWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Mary Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0148",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "Who are Ashley Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0157",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Alexander Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "father(_F0, 'Alexander Jones'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0162",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Jerry Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Jerry Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0167",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Raymond Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "mother(V0, 'Raymond Williams'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0174",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Stephanie Johnson's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "mother(V0, 'Stephanie Johnson'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0176",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Betty Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Betty Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0183",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Mark Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(_F0, 'Mark Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0188",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Thomas Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(_M0, 'Thomas Williams'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0192",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Angela Johnson's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "mother(_M0, 'Angela Johnson'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0196",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Margaret Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(_F0, 'Margaret Jones'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0199",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "Who are Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "father(_F0, 'Thomas Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0214",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Stephanie Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Stephanie Johnson')",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0216",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many children does Mia Johnson have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'Mia Johnson')",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0217",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many children does Abigail Smith have?",
+          "ground_truth": 3,
+          "prolog_query": "parent('Abigail Smith', Who)",
+          "predicted": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0220",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Mia Johnson's brothers?",
+          "ground_truth": [
+            "Paul Johnson"
+          ],
+          "prolog_query": "brother(Who, 'Mia Johnson')",
+          "predicted": [
+            "Paul Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0226",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Jerry Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Jerry Williams')",
+          "predicted": [
+            "Jason Williams",
+            "Samantha Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0235",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Paul Johnson's daughters?",
+          "ground_truth": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "daughter(Who, 'Paul Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0243",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Olivia Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Olivia Williams')",
+          "predicted": [
+            "Larry Williams",
+            "Robert Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0244",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Emily Jones's sisters?",
+          "ground_truth": [
+            "Melissa Jones"
+          ],
+          "prolog_query": "sister(Who, 'Emily Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0248",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Mark Williams's daughters?",
+          "ground_truth": [
+            "Samantha Williams"
+          ],
+          "prolog_query": "daughter(Who, 'Mark Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0254",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "How many grandchildren does Peter Jones have?",
+          "ground_truth": 9,
+          "prolog_query": "grandchild(Who, 'Peter Jones')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0264",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "How many grandchildren does Robert Williams have?",
+          "ground_truth": 8,
+          "prolog_query": "grandchild(Who, 'Robert Williams')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0272",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Angela Johnson's sons?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams"
+          ],
+          "prolog_query": "son(Who, 'Angela Johnson')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0274",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Michelle Williams's sons?",
+          "ground_truth": [
+            "Ronald Jones"
+          ],
+          "prolog_query": "son(Who, 'Michelle Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0275",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Kevin Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Kevin Johnson')",
+          "predicted": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0279",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many children does John Smith have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'John Smith')",
+          "predicted": [
+            "Abigail Smith",
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0282",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Scott Jones's daughters?",
+          "ground_truth": [
+            "Donna Jones"
+          ],
+          "prolog_query": "daughter(Who, 'Scott Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0286",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Ashley Williams's brothers?",
+          "ground_truth": [
+            "Nicholas Williams"
+          ],
+          "prolog_query": "brother(Who, 'Ashley Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0287",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "Who are Joshua Jones's daughters?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "daughter(Who, 'Joshua Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0291",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does Amelia Smith have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Amelia Smith')",
+          "predicted": [
+            "Abigail Smith",
+            "Susan Smith"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0299",
+          "n_hops": 1,
+          "context_type": "context_narrative",
+          "question": "How many siblings does George Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling('George Johnson', Who)",
+          "predicted": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0301",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jeffrey Jones's maternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "prolog_query": "mother(_MWho, 'Jeffrey Jones'), mother(Who, _MWho)",
+          "predicted": [
+            "Amelia Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0306",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Justin Williams's maternal grandmother?",
+          "ground_truth": "Jane Jones",
+          "prolog_query": "mother(_MWho, 'Justin Williams'), mother(Who, _MWho)",
+          "predicted": [
+            "Jane Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0311",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal grandmother?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "father(_FWho, 'Jason Williams'), mother(Who, _FWho)",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0314",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandfather?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "father(_FWho, 'Richard Williams'), father(Who, _FWho)",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0321",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Emily Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "mother(_MWho, 'Emily Jones'), brother(Who, _MWho)",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0322",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Mia Johnson's maternal grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Mia Johnson'), father(Who, _MWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0328",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Patricia Williams's paternal grandfather?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "father(_FWho, 'Patricia Williams'), father(Who, _FWho)",
+          "predicted": [
+            "Mike Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0339",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "prolog_query": "father(_FWho, 'Richard Williams'), mother(Who, _FWho)",
+          "predicted": [
+            "Amelia Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0341",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Lisa Williams's paternal grandmother?",
+          "ground_truth": "Olga Williams",
+          "prolog_query": "father(_FWho, 'Lisa Williams'), mother(Who, _FWho)",
+          "predicted": [
+            "Olga Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0342",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal uncle (FB)?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "father(_FWho, 'Alexander Jones'), brother(Who, _FWho)",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0347",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal aunt (FZ)?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "father(_FWho, 'Alexander Jones'), sister(Who, _FWho)",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0355",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal uncle (FB)?",
+          "ground_truth": "Justin Williams",
+          "prolog_query": "father(_FWho, 'Jason Williams'), brother(Who, _FWho)",
+          "predicted": [
+            "Justin Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0363",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Stephanie Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "mother(_MWho, 'Stephanie Johnson'), father(Who, _MWho)",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0365",
+          "n_hops": 2,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "mother(_MWho, 'Kevin Johnson'), father(Who, _MWho)",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0367",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jacob Jones'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0368",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0378",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "prolog_query": "father(_FWho, 'Kevin Johnson'), father(_GPWho, _FWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Eve Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0379",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Betty Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "mother(_MWho, 'Betty Williams'), mother(_GPWho, _MWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Mary Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0382",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Isabella Jones's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "father(V0, 'Isabella Jones'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0391",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "mother(V0, 'Edward Jones'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0393",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's paternal great-grandfather?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "father(_FWho, 'Jacob Jones'), father(_GPWho, _FWho), father(Who, _GPWho)",
+          "predicted": [
+            "Peter Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0396",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal great-grandfather?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "father(_FWho, 'Jason Williams'), father(_GPWho, _FWho), father(Who, _GPWho)",
+          "predicted": [
+            "Mike Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0397",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jason Williams'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0398",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Nicholas Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "mother(V0, 'Nicholas Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0403",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Mark Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Mark Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0418",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jerry Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jerry Williams'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0427",
+          "n_hops": 3,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jerry Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Jerry Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0438",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Samantha Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Samantha Williams'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0441",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(_M0, 'Edward Jones'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0444",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Michelle Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(_M0, 'Michelle Williams'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0447",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Scott Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "father(_F0, 'Scott Jones'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0460",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0462",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Richard Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "prolog_query": "father(V0, 'Richard Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0467",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Donna Jones'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0468",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jason Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Jason Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0473",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "father(V0, 'Donna Jones'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0477",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Margaret Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "mother(_M0, 'Margaret Jones'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0479",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "father(_F0, 'Thomas Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0481",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Justin Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(_F0, 'Justin Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0482",
+          "n_hops": 4,
+          "context_type": "context_narrative",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jeffrey Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "father(V0, 'Jeffrey Jones'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        }
+      ]
+    },
+    "context_distractor": {
+      "accuracy": 86.0,
+      "hop_acc": {
+        "1": 82.14,
+        "2": 73.08,
+        "3": 95.65,
+        "4": 95.65
+      },
+      "details": [
+        {
+          "question_id": "eskimo_0001",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Justin Williams's father?",
+          "ground_truth": "Larry Williams",
+          "prolog_query": "father(Who, 'Justin Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0005",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Emily Jones's father?",
+          "ground_truth": "Alexander Jones",
+          "prolog_query": "father(Who, 'Emily Jones')",
+          "predicted": [
+            "Alexander Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0008",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Margaret Jones's children?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "child(Who, 'Margaret Jones')",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0017",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Mia Johnson's spouse?",
+          "ground_truth": "Justin Williams",
+          "prolog_query": "spouse('Mia Johnson', Who)",
+          "predicted": [
+            "Justin Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0024",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Patricia Williams's mother?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "mother(Who, 'Patricia Williams')",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0028",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Brian Jones's father?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "father(Who, 'Brian Jones')",
+          "predicted": [
+            "Peter Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0029",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Mike Williams's spouse?",
+          "ground_truth": "Olga Williams",
+          "prolog_query": "spouse('Mike Williams', Who)",
+          "predicted": [
+            "Olga Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0036",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Justin Williams's children?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "parent('Justin Williams', Who)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0039",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Joshua Jones's spouse?",
+          "ground_truth": "Jenny Brown",
+          "prolog_query": "spouse('Joshua Jones', Who)",
+          "predicted": [
+            "Jenny Brown"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0046",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who is Scott Jones's spouse?",
+          "ground_truth": "Lisa Williams",
+          "prolog_query": "spouse('Scott Jones', Who)",
+          "predicted": [
+            "Lisa Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0052",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Ronald Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "mother(_MWho, 'Ronald Jones'), brother(Who, _MWho)",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0053",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Mia Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "mother(_MWho, 'Mia Johnson'), sister(Who, _MWho)",
+          "predicted": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0057",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Thomas Williams's paternal uncle (FB)?",
+          "ground_truth": "Larry Williams",
+          "prolog_query": "father(_FWho, 'Thomas Williams'), brother(Who, _FWho)",
+          "predicted": [
+            "Larry Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0062",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Nancy Jones's paternal grandfather?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "father(_FWho, 'Nancy Jones'), father(Who, _FWho)",
+          "predicted": [
+            "Peter Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0066",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Richard Williams's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones"
+          ],
+          "prolog_query": "mother(_MWho, 'Richard Williams'), sister(Who, _MWho)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0072",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Raymond Williams's maternal grandmother?",
+          "ground_truth": "Jenny Brown",
+          "prolog_query": "mother(_MWho, 'Raymond Williams'), mother(Who, _MWho)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0090",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Ronald Jones's paternal uncles (FB)?",
+          "ground_truth": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "father(_FWho, 'Ronald Jones'), brother(Who, _FWho)",
+          "predicted": [
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0094",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Angela Johnson's maternal aunts (MZ)?",
+          "ground_truth": [
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "prolog_query": "mother(_MWho, 'Angela Johnson'), sister(Who, _MWho)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0095",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who is Kevin Johnson's paternal grandmother?",
+          "ground_truth": "Abigail Smith",
+          "prolog_query": "father(_FWho, 'Kevin Johnson'), mother(Who, _FWho)",
+          "predicted": [
+            "Abigail Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0098",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "Who are Paul Johnson's paternal aunts (FZ)?",
+          "ground_truth": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "prolog_query": "father(_FWho, 'Paul Johnson'), sister(Who, _FWho)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0111",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Jason Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Jason Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0113",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0116",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Samantha Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Samantha Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0118",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Samantha Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "prolog_query": "father(V0, 'Samantha Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0120",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "prolog_query": "father(_FWho, 'Kevin Johnson'), father(_GPWho, _FWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Eve Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0123",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Kimberly Johnson's maternal great-grandmother?",
+          "ground_truth": "Anne Brown",
+          "prolog_query": "mother(_MWho, 'Kimberly Johnson'), mother(_GPWho, _MWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Anne Brown"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0127",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Donna Jones's paternal great-grandmother?",
+          "ground_truth": "Jane Jones",
+          "prolog_query": "father(_FWho, 'Donna Jones'), father(_GPWho, _FWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Jane Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0131",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jacob Jones'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0135",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who is Samantha Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "mother(_MWho, 'Samantha Williams'), mother(_GPWho, _MWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Mary Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0148",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "Who are Ashley Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0157",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Alexander Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "father(_F0, 'Alexander Jones'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0162",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Jerry Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Jerry Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0167",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Raymond Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "mother(V0, 'Raymond Williams'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0174",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Stephanie Johnson's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "mother(V0, 'Stephanie Johnson'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0176",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Betty Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Betty Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0183",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Mark Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(_F0, 'Mark Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0188",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Thomas Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(_M0, 'Thomas Williams'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0192",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Angela Johnson's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "mother(_M0, 'Angela Johnson'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0196",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Margaret Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(_F0, 'Margaret Jones'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0199",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "Who are Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "father(_F0, 'Thomas Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0214",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Stephanie Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Stephanie Johnson')",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0216",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many children does Mia Johnson have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'Mia Johnson')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0217",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many children does Abigail Smith have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'Abigail Smith')",
+          "predicted": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0220",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Mia Johnson's brothers?",
+          "ground_truth": [
+            "Paul Johnson"
+          ],
+          "prolog_query": "brother(Who, 'Mia Johnson')",
+          "predicted": [
+            "Paul Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0226",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Jerry Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Jerry Williams')",
+          "predicted": [
+            "Jason Williams",
+            "Samantha Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0235",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Paul Johnson's daughters?",
+          "ground_truth": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "daughter(Who, 'Paul Johnson')",
+          "predicted": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0243",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Olivia Williams have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Olivia Williams')",
+          "predicted": [
+            "Larry Williams",
+            "Robert Williams"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0244",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Emily Jones's sisters?",
+          "ground_truth": [
+            "Melissa Jones"
+          ],
+          "prolog_query": "sister(Who, 'Emily Jones')",
+          "predicted": [
+            "Melissa Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0248",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Mark Williams's daughters?",
+          "ground_truth": [
+            "Samantha Williams"
+          ],
+          "prolog_query": "daughter(Who, 'Mark Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0254",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "How many grandchildren does Peter Jones have?",
+          "ground_truth": 9,
+          "prolog_query": "grandchild(Who, 'Peter Jones')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0264",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "How many grandchildren does Robert Williams have?",
+          "ground_truth": 8,
+          "prolog_query": "grandchild(Who, 'Robert Williams')",
+          "predicted": [],
+          "count": 0,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0272",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Angela Johnson's sons?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams"
+          ],
+          "prolog_query": "son(Who, 'Angela Johnson')",
+          "predicted": [
+            "Jason Williams",
+            "Jerry Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0274",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Michelle Williams's sons?",
+          "ground_truth": [
+            "Ronald Jones"
+          ],
+          "prolog_query": "son(Who, 'Michelle Williams')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0275",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Kevin Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Kevin Johnson')",
+          "predicted": [
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0279",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many children does John Smith have?",
+          "ground_truth": 3,
+          "prolog_query": "child(Who, 'John Smith')",
+          "predicted": [
+            "Abigail Smith",
+            "Amelia Smith",
+            "Susan Smith"
+          ],
+          "count": 3,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0282",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Scott Jones's daughters?",
+          "ground_truth": [
+            "Donna Jones"
+          ],
+          "prolog_query": "daughter(Who, 'Scott Jones')",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0286",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Ashley Williams's brothers?",
+          "ground_truth": [
+            "Nicholas Williams"
+          ],
+          "prolog_query": "brother(Who, 'Ashley Williams')",
+          "predicted": [
+            "Nicholas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0287",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "Who are Joshua Jones's daughters?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "daughter(Who, 'Joshua Jones')",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0291",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does Amelia Smith have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'Amelia Smith')",
+          "predicted": [
+            "Abigail Smith",
+            "Susan Smith"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0299",
+          "n_hops": 1,
+          "context_type": "context_distractor",
+          "question": "How many siblings does George Johnson have?",
+          "ground_truth": 2,
+          "prolog_query": "sibling(Who, 'George Johnson')",
+          "predicted": [
+            "Evelyn Johnson",
+            "Jessica Johnson"
+          ],
+          "count": 2,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0301",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jeffrey Jones's maternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "prolog_query": "mother(_MWho, 'Jeffrey Jones'), mother(Who, _MWho)",
+          "predicted": [
+            "Amelia Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0306",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Justin Williams's maternal grandmother?",
+          "ground_truth": "Jane Jones",
+          "prolog_query": "mother(_MWho, 'Justin Williams'), mother(Who, _MWho)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0311",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal grandmother?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "father(_FWho, 'Jason Williams'), mother(Who, _FWho)",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0314",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandfather?",
+          "ground_truth": "Robert Williams",
+          "prolog_query": "father(_FWho, 'Richard Williams'), father(Who, _FWho)",
+          "predicted": [
+            "Robert Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0321",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Emily Jones's maternal uncle (MB)?",
+          "ground_truth": "Thomas Williams",
+          "prolog_query": "mother(_MWho, 'Emily Jones'), brother(Who, _MWho)",
+          "predicted": [
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0322",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Mia Johnson's maternal grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Mia Johnson'), father(Who, _MWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0328",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Patricia Williams's paternal grandfather?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "father(_FWho, 'Patricia Williams'), father(Who, _FWho)",
+          "predicted": [
+            "Mike Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0339",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Richard Williams's paternal grandmother?",
+          "ground_truth": "Amelia Smith",
+          "prolog_query": "father(_FWho, 'Richard Williams'), mother(Who, _FWho)",
+          "predicted": [
+            "Amelia Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0341",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Lisa Williams's paternal grandmother?",
+          "ground_truth": "Olga Williams",
+          "prolog_query": "father(_FWho, 'Lisa Williams'), mother(Who, _FWho)",
+          "predicted": [
+            "Olga Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0342",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal uncle (FB)?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "father(_FWho, 'Alexander Jones'), brother(Who, _FWho)",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0347",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Alexander Jones's paternal aunt (FZ)?",
+          "ground_truth": "Katherine Jones",
+          "prolog_query": "father(_FWho, 'Alexander Jones'), sister(Who, _FWho)",
+          "predicted": [
+            "Katherine Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0355",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal uncle (FB)?",
+          "ground_truth": "Justin Williams",
+          "prolog_query": "father(_FWho, 'Jason Williams'), brother(Who, _FWho)",
+          "predicted": [
+            "Justin Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0363",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Stephanie Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "mother(_MWho, 'Stephanie Johnson'), father(Who, _MWho)",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0365",
+          "n_hops": 2,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's maternal grandfather?",
+          "ground_truth": "Joshua Jones",
+          "prolog_query": "mother(_MWho, 'Kevin Johnson'), father(Who, _MWho)",
+          "predicted": [
+            "Joshua Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0367",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jacob Jones'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0368",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0378",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Kevin Johnson's paternal great-grandmother?",
+          "ground_truth": "Eve Johnson",
+          "prolog_query": "father(_FWho, 'Kevin Johnson'), father(_GPWho, _FWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Eve Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0379",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Betty Williams's maternal great-grandmother?",
+          "ground_truth": "Mary Smith",
+          "prolog_query": "mother(_MWho, 'Betty Williams'), mother(_GPWho, _MWho), mother(Who, _GPWho)",
+          "predicted": [
+            "Mary Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0382",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Isabella Jones's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "prolog_query": "father(V0, 'Isabella Jones'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Alexander Jones",
+            "Edward Jones",
+            "Scott Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0391",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "mother(V0, 'Edward Jones'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0393",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jacob Jones's paternal great-grandfather?",
+          "ground_truth": "Peter Jones",
+          "prolog_query": "father(_FWho, 'Jacob Jones'), father(_GPWho, _FWho), father(Who, _GPWho)",
+          "predicted": [
+            "Peter Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0396",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's paternal great-grandfather?",
+          "ground_truth": "Mike Williams",
+          "prolog_query": "father(_FWho, 'Jason Williams'), father(_GPWho, _FWho), father(Who, _GPWho)",
+          "predicted": [
+            "Mike Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0397",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jason Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jason Williams'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0398",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Nicholas Williams's mother's sister's childs (MZC)?",
+          "ground_truth": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "mother(V0, 'Nicholas Williams'), sister(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Jason Williams",
+            "Jerry Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0403",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Mark Williams's father's brother's childs (FBC)?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Mark Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0418",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who is specifically Jerry Williams's maternal great-grandfather?",
+          "ground_truth": "John Smith",
+          "prolog_query": "mother(_MWho, 'Jerry Williams'), mother(_GPWho, _MWho), father(Who, _GPWho)",
+          "predicted": [
+            "John Smith"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0427",
+          "n_hops": 3,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jerry Williams's mother's brother's childs (MBC)?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Jerry Williams'), brother(V1, V0), child(Who, V1)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0438",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Samantha Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Samantha Williams'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0441",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Edward Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(_M0, 'Edward Jones'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0444",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Michelle Williams's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Nicholas Williams",
+            "Samantha Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "mother(_M0, 'Michelle Williams'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [],
+          "count": null,
+          "correct": false,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0447",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Scott Jones's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "prolog_query": "father(_F0, 'Scott Jones'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Kevin Johnson",
+            "Kimberly Johnson",
+            "Raymond Williams",
+            "Richard Williams",
+            "Stephanie Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0460",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Ashley Williams's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "mother(V0, 'Ashley Williams'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0462",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Richard Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "prolog_query": "father(V0, 'Richard Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Justin Williams",
+            "Mark Williams",
+            "Patricia Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0467",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's mother's maternal aunt's childs?",
+          "ground_truth": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "prolog_query": "mother(V0, 'Donna Jones'), mother(_M1, V0), sister(V1, _M1), child(Who, V1)",
+          "predicted": [
+            "Angela Johnson",
+            "Mia Johnson",
+            "Paul Johnson"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0468",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jason Williams's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "prolog_query": "father(V0, 'Jason Williams'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Lisa Williams",
+            "Michelle Williams",
+            "Thomas Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0473",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Donna Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "father(V0, 'Donna Jones'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0477",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Margaret Jones's maternal aunt's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "prolog_query": "mother(_M0, 'Margaret Jones'), sister(V0, _M0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0479",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Thomas Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "prolog_query": "father(_F0, 'Thomas Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Ashley Williams",
+            "Betty Williams",
+            "Jason Williams",
+            "Jerry Williams",
+            "Nicholas Williams",
+            "Samantha Williams"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0481",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Justin Williams's paternal uncle's grandchilds?",
+          "ground_truth": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "prolog_query": "father(_F0, 'Justin Williams'), brother(V0, _F0), grandchild(Who, V0)",
+          "predicted": [
+            "Donna Jones",
+            "Emily Jones",
+            "Jacob Jones",
+            "Jeffrey Jones",
+            "Melissa Jones",
+            "Raymond Williams",
+            "Richard Williams",
+            "Ronald Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        },
+        {
+          "question_id": "eskimo_0482",
+          "n_hops": 4,
+          "context_type": "context_distractor",
+          "question": "In the Eskimo (descriptive) system, who are specifically Jeffrey Jones's father's paternal uncle's childs?",
+          "ground_truth": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "prolog_query": "father(V0, 'Jeffrey Jones'), father(_F1, V0), brother(V1, _F1), child(Who, V1)",
+          "predicted": [
+            "Isabella Jones",
+            "Margaret Jones",
+            "Nancy Jones"
+          ],
+          "count": null,
+          "correct": true,
+          "error": null
+        }
+      ]
+    }
+  }
+}
